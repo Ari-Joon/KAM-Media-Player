@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.7.1 - 2027-01-01
+
+Songs are not skipped any more.
+
+### Fixed
+
+- **A song that YouTube does not give at first is played all the same.** Since the end of December
+  some visits to YouTube get the beginning of a song and not the rest, and it has nothing to do with
+  the song or its link. KAM took that for the whole song, was refused, and went on to the next one
+  after two seconds: on one evening that was every second song. Now it asks again, looks for the same
+  recording on SoundCloud, and tries the other way of asking, one right after the other. Most songs
+  start as fast as before, and one that is refused about a second later.
+- **One bad visit does not spoil the songs after it.** Every song is asked for by itself now, and
+  nothing that YouTube leaves with KAM is kept for the next one.
+- A long mix that is refused in the middle goes on from there.
+
 ## 2.7.0 - 2027-01-01
 
 A playlist from Apple Music comes over by itself, and KAM asks only where it is not sure.
