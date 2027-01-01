@@ -1,0 +1,70 @@
+# Where the sound, the videos and the pictures come from
+
+This describes the software accurately. It is not legal advice.
+
+## The short version
+
+| What | How | Allowed by their terms? |
+|---|---|---|
+| The sound of a song from YouTube | yt-dlp | **No** |
+| The sound of a song from SoundCloud | yt-dlp | **No** |
+| Search on both, covers, songs like this one | The same way their own pages ask | Not offered for this |
+| Spotify, Apple Music, Deezer, Tidal | The name of a pasted song, from the address each offers for that | Yes. No sound is taken from them |
+| Playlists from Spotify and Apple Music | The copy of their own data that both give to whoever asks for it, read as a file. KAM asks neither of them for anything | Yes |
+| How many people are in a band | MusicBrainz' public API, one question a second | Yes |
+| Videos and pictures in KAM Links | yt-dlp, and then sent to the channel as files | **No**, on most of the sites |
+
+So this is software for private use, by you and your friends. There is an installer on its
+page at GitHub because friends need one. It is not in an app store and is not for sale, and
+that is the reason. **Not charging for it does not change it.** No money
+involved makes trouble much less likely, but the terms are about how the sound is obtained,
+not about who profits.
+
+There is no free licensed way to do the same. YouTube offers none for sound by itself.
+SoundCloud gives keys to its official API only to people with a paid Artist Pro
+subscription. Anybody who means to offer KAM to the public needs a licensed source first,
+and the place for it is `app/worker/songs.py`, the one file that knows where songs come from.
+
+## What KAM Media Player does
+
+It runs on your computer, and your computer asks the sites. A song that is on, or next, is
+fetched into a temporary folder, played from there, listened to once for the visualisations,
+and deleted when it is no longer on, next or just before. What remains of it is numbers:
+beats, sections and levels, from which no sound can be made again.
+
+In a session every listener's own KAM does this for itself. No sound passes from one to
+another, or through the server.
+
+## What KAM Links does
+
+Somebody posts a link to a post. The server fetches its video or its pictures, makes them
+small enough for Discord if it has to, sends them to that channel, and deletes them. It knows
+a fixed list of sites and opens nothing else. YouTube, Twitch, Streamable, Vimeo and Medal are
+not on it, because Discord has their own players. Deleting the message with the link deletes
+what came with it.
+
+## What it does not do
+
+KAM does not get round a refusal.
+
+- No accounts, no cookies and no signing in.
+- No proxies, and nothing else that disguises where a request comes from.
+- No answering of a "check that you are not a robot", by machine or otherwise. The site is
+  left alone until it passes.
+- Songs that are locked, or sold and not streamed, are not unlocked.
+
+YouTube opens some songs only once the time of an advertisement has gone by. KAM waits that
+long.
+
+## What the licence does not grant
+
+KAM's licence is about KAM. It grants nothing in music, videos, artwork,
+trademarks or anybody else's service.
+
+- https://www.youtube.com/t/terms
+- https://soundcloud.com/terms-of-use
+- https://developers.soundcloud.com/docs/api/terms-of-use
+- https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service
+
+Whoever runs a copy is responsible for the terms of the sites it asks, for copyright and
+related rights, and for taking down what they are asked to take down, where they live.

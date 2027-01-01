@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="How a song becomes a VisualScore: found and fetched, played from its first piece, listened to in about half a second, and kept as numbers that a visualisation looks up by the position in the song.">
+  <title>KAM Media Player, from song to VisualScore</title>
+
+  <defs>
+    <style>
+      .panel { fill: #14161c; stroke: #262b36; stroke-width: 1.5; }
+      .box   { fill: #1b1e26; stroke: #333a48; stroke-width: 1.5; }
+      .score { fill: #1a1710; stroke: #7a6512; stroke-width: 1.5; }
+      .h     { font: 600 13px "Segoe UI", Inter, system-ui, sans-serif; fill: #ffd21a; letter-spacing: 1.6px; }
+      .t     { font: 500 14px "Segoe UI", Inter, system-ui, sans-serif; fill: #e8edf2; }
+      .s     { font: 400 12px "Segoe UI", Inter, system-ui, sans-serif; fill: #8fa3ad; }
+      .m     { font: 400 11.5px ui-monospace, "Cascadia Code", Consolas, monospace; fill: #8fa3ad; }
+      .g     { fill: #ffd21a; }
+      .flow  { stroke: #4a555c; stroke-width: 1.6; fill: none; }
+      .flowg { stroke: #ffd21a; stroke-width: 2; fill: none; }
+    </style>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4a555c"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#ffd21a"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="520" fill="#0c0e13"/>
+
+  <text x="48" y="52" class="h">FROM SONG TO SCORE</text>
+  <text x="48" y="80" style="font:600 22px 'Segoe UI',Inter,system-ui,sans-serif; fill:#e8edf2">It listens once. The music never waits for it.</text>
+
+  <rect x="48" y="112" width="252" height="122" rx="7" class="box"/>
+  <text x="64" y="138" class="t">1 · Find and fetch</text>
+  <text x="64" y="160" class="s">A search, or a pasted link. The</text>
+  <text x="64" y="178" class="s">sound comes in pieces and is heard</text>
+  <text x="64" y="196" class="s">from the first of them</text>
+  <text x="64" y="220" class="m g">temporary, and deleted</text>
+
+  <rect x="332" y="112" width="252" height="122" rx="7" class="box"/>
+  <text x="348" y="138" class="t">2 · Listen</text>
+  <text x="348" y="160" class="s">The whole song, one channel, in a</text>
+  <text x="348" y="178" class="s">worker beside the page</text>
+  <text x="348" y="220" class="m g">0.3 to 0.6 s a song</text>
+
+  <rect x="616" y="112" width="252" height="122" rx="7" class="box"/>
+  <text x="632" y="138" class="t">3 · Understand</text>
+  <text x="632" y="160" class="s">Beats and bars. Kick, snare, hi-hat.</text>
+  <text x="632" y="178" class="s">Sections. Seven lanes, sixteen</text>
+  <text x="632" y="196" class="s">bands. How driven, how bright</text>
+  <text x="632" y="220" class="m g">VisualScore 2.1.0</text>
+
+  <rect x="900" y="112" width="252" height="122" rx="7" class="box"/>
+  <text x="916" y="138" class="t">4 · Keep the numbers</text>
+  <text x="916" y="160" class="s">For the songs heard last, so that</text>
+  <text x="916" y="178" class="s">it is there at once next time</text>
+  <text x="916" y="220" class="m g">200 KB a song, 25 MB in all</text>
+
+  <path d="M 300 173 L 332 173" class="flow" marker-end="url(#a)"/>
+
+  <path d="M 584 173 L 616 173" class="flow" marker-end="url(#a)"/>
+
+  <path d="M 868 173 L 900 173" class="flow" marker-end="url(#a)"/>
+
+  <!-- ================= The lane model ================= -->
+  <rect x="48" y="266" width="1104" height="196" rx="10" class="panel"/>
+  <text x="72" y="296" class="h">WHY IT IS SHAPED LIKE THIS</text>
+
+  <text x="72" y="326" class="t">Lanes are dense arrays with a fixed rate, not events to look for.</text>
+  <text x="72" y="350" class="s">A visualisation draws sixty times a second and cannot afford to search. Every lane has one value for each frame at 30 a second, so</text>
+  <text x="72" y="368" class="s">the value for any position in the song is an index into an array, and takes the same time wherever that is.</text>
+
+  <text x="72" y="402" class="m" style="fill:#ffd21a; font-size:14px">lane[int(playbackSec * fps)]</text>
+
+  <text x="640" y="402" class="s">Values are 0 to 1, rounded to three decimals.</text>
+  <text x="640" y="420" class="s">Hits have a time and a strength each, because a drum</text>
+  <text x="640" y="438" class="s">that is 30 ms late is one that everybody can see.</text>
+
+  <!-- lane strip -->
+  <g transform="translate(72, 416)">
+    <text x="0" y="14" class="s">energy</text>
+    <g transform="translate(56, 2)">
+      <rect x="0"   y="0" width="8" height="14" rx="2" fill="#3a4250"/>
+      <rect x="12"  y="0" width="8" height="14" rx="2" fill="#4d5768"/>
+      <rect x="24"  y="0" width="8" height="14" rx="2" fill="#6d7a8d"/>
+      <rect x="36"  y="0" width="8" height="14" rx="2" fill="#ffd21a"/>
+      <rect x="48"  y="0" width="8" height="14" rx="2" fill="#8fa3ad"/>
+      <rect x="60"  y="0" width="8" height="14" rx="2" fill="#6d7a8d"/>
+      <rect x="72"  y="0" width="8" height="14" rx="2" fill="#4d5768"/>
+      <rect x="84"  y="0" width="8" height="14" rx="2" fill="#3a4250"/>
+      <rect x="96"  y="0" width="8" height="14" rx="2" fill="#4d5768"/>
+      <rect x="108" y="0" width="8" height="14" rx="2" fill="#6d7a8d"/>
+      <rect x="120" y="0" width="8" height="14" rx="2" fill="#8fa3ad"/>
+      <rect x="132" y="0" width="8" height="14" rx="2" fill="#6d7a8d"/>
+    </g>
+    <text x="204" y="14" class="m" style="fill:#ffd21a">↑ one frame</text>
+  </g>
+
+  <text x="48" y="498" class="s">Beats were 23 to 34 ms late until December 2026. Every visualisation answers within 40 ms now, measured from the picture.</text>
+</svg>

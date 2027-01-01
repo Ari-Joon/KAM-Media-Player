@@ -1,0 +1,93 @@
+# Privacy
+
+Effective: 1 January 2027
+
+KAM has no accounts, no advertising and no telemetry. Nothing about you, or what you listen
+to, is sent to the people who wrote it. What follows is everything it keeps and everybody it
+asks.
+
+## KAM Media Player, on your computer
+
+### What it keeps
+
+In `%APPDATA%\KAM Media Player`, and nowhere else:
+
+| | |
+|---|---|
+| `library.json` | Favourites, playlists, also those you brought over, the last 300 songs played, your settings, the name you chose for sessions, what was on when you closed it, and where its window was |
+| `artists.json` | How many people are in the bands you have played, for 60 days |
+| `visuals` | What was worked out about the songs you heard last, for their visualisations: numbers, not sound, and never more than 25MB |
+| `finder` | A newer yt-dlp than the one it came with, when there is one |
+| `log.txt` | What it did since it was opened, and what went wrong, with the names of songs. Empty again at the next start |
+
+The rest of that folder is Chromium's own: compiled code, and covers it has shown.
+
+A song has a file only while it is on, next, or was just on, in a folder called
+`kam-playing-` and eight letters among Windows' temporary files. Closing KAM deletes them,
+and if it did not get to, the next start does.
+
+Uninstalling KAM leaves its folder, so that your playlists are there if you come back.
+Delete the folder and everything is gone. **Look before you share it**: it is a record of
+what you listen to.
+
+### What you bring over
+
+A file from Spotify, Apple or anywhere else is read on your computer and goes nowhere. Such a
+file can have your address in it, what you paid and everything you ever listened to. KAM opens
+only the parts that hold playlists, and keeps the names of the songs, who they are by and how
+long they are. It keeps no copy of the file and does not change it.
+
+KAM has no way into your account there: you ask for the file on Spotify's or Apple's own page,
+in your own browser.
+
+### Whom it asks
+
+| | What for | What they learn |
+|---|---|---|
+| YouTube | Search, what to finish your words with, songs, covers, songs like this one. A song out of a list you brought over is looked for by its name when it is its turn, and not before | What you search for and play, from your internet address, as if you visited |
+| SoundCloud | Search, songs, covers, songs like this one | The same |
+| MusicBrainz | How many people are in a band | The names of artists |
+| Spotify, Apple Music, Deezer, Tidal | The name of a song, when you paste a link to one | That link |
+| GitHub | Whether there is a new version of KAM, when it is opened and every four hours | That somebody at your address has KAM |
+| PyPI | Whether there is a new yt-dlp, once a day | That somebody at your address looked |
+| Your session server | Only while you listen together | See below |
+
+Each has its own privacy notice, and each sees your internet address, as every website does.
+
+## Listening together
+
+A session goes through a small server that whoever gave you KAM is running. While you are in
+one it knows the name you typed, the queue, who added which song, and who pressed what, and
+tells the others in the session. It knows your internet address, to count how many codes one
+address tries in a minute. No sound goes through it.
+
+It keeps all of that in memory only. A session is forgotten three minutes after the last
+person leaves, and nothing is written to a disk or to a log.
+
+Anybody who has the code can join. Leave, start another, and the old code leads nowhere.
+
+## KAM Links, on Discord
+
+With Message Content Intent switched on, the bot is sent the messages in the channels it can
+see. It looks for links to the sites it knows, and does nothing with any others. For a message
+with such a link it fetches what is in the post and answers. It remembers which answer belongs
+to which message, for the last 500 and in memory, so that deleting yours deletes its own.
+
+- It keeps no messages, no names and nobody's history.
+- Its log says which site, how large and how long it took. Not who asked, where, or for what.
+- A video or a picture is a file on the server for the seconds it takes to fetch and send.
+- After that only Discord has it, in the message. What people see comes from an address on the
+  server, which hands the file on from Discord when Discord's own servers ask for it, and keeps
+  no copy. They ask for everybody, so the server never learns who is looking. Delete the message
+  and the address leads nowhere.
+- It counts links for each person for five minutes, so that nobody can keep it busy.
+
+The site a link leads to sees a request from the server, without who posted it: the parts of
+a link that say who shared it are taken off first.
+
+## Whoever runs a server
+
+Every server is somebody's own, with their own accounts at Fly and Discord. They are the one
+to ask about it, and they are responsible for it. This project runs none for the public and
+receives nothing from any of them. The company whose computers it runs on sees connections as
+any host does.
