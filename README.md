@@ -31,8 +31,8 @@ answers a drum within 40 milliseconds.
 
 ![Nine acts, dressed as themselves](docs/img/stickmen-acts.webp)
 
-227 acts are dressed as themselves, and everybody else gets an outfit of their own. Whoever
-sings is in front with the microphone, a band brings its instruments, and the dancers are
+227 acts are dressed as themselves and in their own skin, and everybody else gets an outfit of
+their own. Whoever sings is in front with the microphone, a band brings its instruments, and the dancers are
 behind them. Every song is choreographed before it starts: one dance for the chorus, every time
 it comes back, everybody down before the drop, and a pose to finish on.
 
@@ -63,7 +63,7 @@ learns about you stays on your computer.
 <td width="50%" align="center"><img src="docs/img/search.webp" alt="Searching all of it at once"><br><b>One search</b> through your own lists, YouTube and SoundCloud</td>
 </tr>
 <tr>
-<td width="50%" align="center"><img src="docs/img/bring.webp" alt="Two ways to bring a playlist"><br><b>Paste the link of a playlist</b>, and that is all. No passwords: you stay signed in where you are</td>
+<td width="50%" align="center"><img src="docs/img/bring.webp" alt="Two ways to bring a playlist"><br><b>Paste the link of a playlist</b>, and that is all. What is in one from Apple Music is listed in KAM. No passwords: you stay signed in where you are</td>
 <td width="50%" align="center"><img src="docs/img/playlist.webp" alt="A playlist that came from Spotify"><br><b>Or make it KAM's own</b>, to shuffle it and to mix it with everything else</td>
 </tr>
 </table>

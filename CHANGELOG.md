@@ -1,5 +1,51 @@
 # Changelog
 
+## 2.4.0 - 2027-01-01
+
+Beside the real Apple Music, and everybody in their own skin.
+
+### Added
+
+- **The songs of an Apple Music playlist are in KAM.** Paste its link, or press it among your
+  playlists, and what is in it is listed there, always as it is now. While Apple Music plays, the
+  same list stands beside the visualisation. Apple shows it in KAM itself, in the small player that
+  it hands out for other pages. Lists at Spotify still open there: it has a player like that too,
+  but not for an app that also plays music from elsewhere.
+- **KAM for a friend, by link.** The installer is too large for Discord, and the release is where
+  nobody else can see it. So the server has a page for it, at an address that nobody can guess. It
+  always has the newest version, and says what to press when Windows warns. Sending it costs
+  nothing: it goes into the same daily limit as what KAM Links sends.
+
+### Changed
+
+- **Everybody on the stage has their own skin.** They were all white, whoever they were. Now each of
+  the 227 acts that KAM dresses, and 1,800 more, have the tone of whoever it is, and in a group
+  each member their own. It is one even tone, and nothing else is made of anybody's looks. Of whom
+  KAM does not know it, it does not guess: they are a pale violet, as the light is. And the dancers,
+  and the echoes of whoever sings alone, are in a colour of the stage that is never somebody's
+  skin. In warm light they were brown.
+- **Shuffle, repeat and the song's bar say why, where another app lets nobody else do that**, with a
+  button that opens that app. Apple Music only lets others play, pause, skip and go back. The
+  buttons were grey, and nobody said anything.
+
+### Fixed
+
+- **Apple Music has the visualisations.** It says how long a song is a second or two after what it is
+  called. By then KAM had chosen its own copy to draw by, and for the first song that was tried
+  that was a film of it, 79 seconds longer, so there was nothing but a cover. Now KAM takes the
+  recording that is as long as the one that plays.
+- **And they keep time with it.** Apple Music says only whole seconds, and zero in each of them while
+  a song loads. KAM took the name for the beginning, was up to 1.7 seconds ahead, and half of one
+  for good. Now it is half a second at most where you pick a song, closer the longer it runs, and
+  exact where one follows by itself. Where it is put right, the picture glides there and does not
+  jump. Worked out from how the real app was seen to tell it, in 300 songs that were made up.
+- The same goes for a song that you begin again there, or move within: it loads for a moment, and
+  KAM had gone on without it. In 600 tries that was 0.8 seconds in the middle and 2.5 at worst, for
+  half a minute. Now it is a quarter of a second, and half of one in 95 of 100.
+- In the smallest window one letter was left of a song's name, and "Apple Music" lay over the heart.
+- A guest's name ends where the song's begins. In "Rihanna ft. Drake - What's My Name" the guest was
+  called "Drake - What's My Name", whom nobody knows, and was dressed accordingly.
+
 ## 2.3.2 - 2027-01-01
 
 Steady beside every app.

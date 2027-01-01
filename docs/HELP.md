@@ -8,7 +8,8 @@ Windows warns you the first time that it does not know this app. That is because
 signed, which costs money every year. Press **More info** and then **Run anyway**, if the file
 came from somebody you know.
 
-For a new version you get a new file. Open it: your songs, playlists and what ∞ has learned stay.
+For a new version, go back to the page that you got KAM from and open the file that is there now.
+Your songs, playlists and what ∞ has learned stay.
 
 ## When something is wrong
 
@@ -31,6 +32,12 @@ best, in every list that the song is in.
 **What Spotify or Apple Music plays is not in KAM.** Look in the settings, at the top right,
 whether *Show what Spotify and Apple Music play* is on. While you listen together it is off. In a
 browser KAM shows music, and leaves other videos alone.
+
+**Shuffle, repeat or the song's bar do nothing beside Apple Music.** It lets other apps only play,
+pause, skip and go back. Shuffle in its own window, and KAM goes along with it.
+
+**A playlist from Apple Music plays only 90 seconds of a song.** That is the play button inside
+Apple's own list. Press *Play in Apple Music* above it instead, and play there.
 
 **∞ cannot be pressed.** While another app plays, that app decides what comes next, and in a
 session it is the KAM of whoever has been there longest.

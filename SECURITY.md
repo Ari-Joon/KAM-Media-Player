@@ -21,13 +21,17 @@ uploaded.
   of KAM for 22 named things and no others.
 - Its Content Security Policy runs only KAM's own code. Words from outside are put on the
   page as text and never as HTML.
+- What is in a list at Apple Music is shown by Apple's own player, in a frame that has nothing to
+  do with the rest. It can ask KAM for nothing, it cannot take the window anywhere, and no other
+  address may be in a frame at all.
 - Pictures come from three hosts, YouTube's, SoundCloud's and Google's, by way of KAM.
 - Songs are found by yt-dlp in a process of its own, with a Python that comes with KAM and
   takes no notice of any other on the computer.
 - What Spotify, Apple Music and the others play comes from Windows, by way of a small program
   that comes with KAM. It reads what Windows itself shows beside the volume, and it can press
   play, pause, next and back there, move to another place, mix, repeat, and turn that app up or
-  down. It has no connection to anything and no other orders.
+  down. It has no connection to anything and no other orders. KAM itself can also bring such an
+  app to the front, if it came out of Microsoft's store and plays something.
 - A link opens in your browser, and only if it is `https`. One to a playlist opens Spotify or
   Apple Music, with an address that KAM writes itself out of what kind of list it is and its
   number.
@@ -69,6 +73,10 @@ gives. That trusts PyPI and yt-dlp's authors, as installing it by hand does.
   temporary folder.
 - It never mentions anybody, whatever a caption says, and takes its answers back when the
   message is deleted.
+- **The page for friends** is at an address with 24 random characters, which are in no project, and
+  which the server never writes down. Any other address gets the same answer as a page that is not
+  there. Whoever has it can
+  fetch the installer and nothing else, and a new address makes the old one lead nowhere.
 - Nothing is kept, so there is nothing to steal but the bot's token, which is a secret at the
   host and in no file of the image.
 

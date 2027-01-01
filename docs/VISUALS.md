@@ -81,6 +81,13 @@ are as many of them as there are on the record, guests included. Whoever sings i
 a microphone, a band has its instruments, and the dancers are behind them, dimmed, so that
 nobody takes one for the other.
 
+**Everybody in their own skin.** Each of those acts, and 1,800 more, has the tone of whoever it is,
+in ten even steps from fair to deep, and each member of a group has their own. That is all there
+is of anybody: no features and no hair, and nobody is made lighter or darker for a part. Of whom
+KAM does not know it, it does not guess from a name, a country or a kind of music. They are a
+pale violet, which is nobody's. The dancers are in a colour of the stage, and never in one that
+could be skin: it goes from pink to green by way of plum and blue, and not through brown.
+
 ![Nine acts, dressed as themselves](img/stickmen-acts.webp)
 
 **289 dances** in **20 styles**, from the Charleston to the shuffle, written as they are taught,

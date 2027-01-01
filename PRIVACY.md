@@ -60,7 +60,8 @@ KAM has no way into your account there: you ask for the file on Spotify's or App
 in your own browser.
 
 Of a playlist that you give it as a link, KAM keeps that link and the name you gave it. It opens
-in the app it is from, and KAM does not look into it.
+in the app it is from. What is in a list at Apple Music is also shown in KAM, by Apple's own
+player in a frame of its own, as on any page that has one. KAM does not look into it.
 
 ### Whom it asks
 
@@ -71,6 +72,7 @@ in the app it is from, and KAM does not look into it.
 | ListenBrainz | Which songs go together, for ∞, each time fewer than three are still to come | The names of at most twelve songs: the one that is on, some from your queue, and a few that you love. Where it knows too little, also of those that YouTube or SoundCloud suggest. Nothing that says who you are, but your internet address |
 | MusicBrainz | How many people are in a band | The names of artists |
 | Spotify, Apple Music, Deezer, Tidal | The name of a song, when you paste a link to one. Not for a playlist or an album | That link |
+| Apple Music | The songs of a list there, while you have it open or it stands beside the visualisation | Which list you look at, from your internet address. Its player keeps its own cookies, in KAM and nowhere else |
 | GitHub | Whether there is a new version of KAM, when it is opened and every four hours | That somebody at your address has KAM |
 | PyPI | Whether there is a new yt-dlp, once a day | That somebody at your address looked |
 | Your session server | Only while you listen together | See below |
@@ -86,6 +88,9 @@ address tries in a minute. No sound goes through it.
 
 It keeps all of that in memory only. A session is forgotten three minutes after the last
 person leaves, and nothing is written to a disk or to a log.
+
+Whoever was given the address of the installer fetches it from the same server. Its log says then
+that KAM was fetched, and not by whom.
 
 Anybody who has the code can join. Leave, start another, and the old code leads nowhere.
 
