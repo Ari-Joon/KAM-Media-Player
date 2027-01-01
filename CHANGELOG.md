@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.4.1 - 2027-01-01
+
+### Fixed
+
+- The small picture of the stick men on the first page, and KAM's own cover with three of them, still
+  had everybody white. Both are drawn anew, as people look on the stage now.
+
 ## 2.4.0 - 2027-01-01
 
 Beside the real Apple Music, and everybody in their own skin.
