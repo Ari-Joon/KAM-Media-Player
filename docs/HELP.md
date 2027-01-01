@@ -11,6 +11,18 @@ came from somebody you know.
 For a new version, go back to the page that you got KAM from and open the file that is there now.
 Your songs, playlists and what ∞ has learned stay.
 
+## A playlist from Spotify or Apple Music
+
+Paste its link at the top of KAM, and it is in your playlists. Its songs play in their own app then.
+To have it as a playlist of KAM's own:
+
+1. Press *Bring it into KAM, song by song* on its page.
+2. Open it in its own app, switch off shuffle and autoplay there, and play the first song.
+3. Back in KAM, press the recording that you want, or its number. The next song comes by itself.
+
+Press the picture of a recording to hear it first. You can stop at any time: what you have chosen is
+in the list already. Later, play the song after the last one and go on.
+
 ## When something is wrong
 
 **A song takes several seconds to start.** YouTube says where some songs are and opens
@@ -27,7 +39,8 @@ next time it is opened.
 
 **It plays the wrong recording of a song you brought over.** Only its name came with it, and KAM
 takes what fits that name best. *Try another recording*, in the song's menu, takes the next
-best, in every list that the song is in.
+best, in every list that the song is in. *Choose the recordings*, in the menu of the list, goes
+through all of them with you.
 
 **What Spotify or Apple Music plays is not in KAM.** Look in the settings, at the top right,
 whether *Show what Spotify and Apple Music play* is on. While you listen together it is off. In a
@@ -61,3 +74,4 @@ time KAM is opened. It has the names of songs in it, so look before you share it
 | Q, S, E | Up next, shuffle, ∞ |
 | L, T, D | Love it, thumb up, thumb down |
 | Ctrl+K or / | Search |
+| 1 to 5, Enter, 0 | While you choose recordings: that one, the best match, none of them |

@@ -66,6 +66,9 @@ learns about you stays on your computer.
 <td width="50%" align="center"><img src="docs/img/bring.webp" alt="Two ways to bring a playlist"><br><b>Paste the link of a playlist</b>, and that is all. What is in one from Apple Music is listed in KAM. No passwords: you stay signed in where you are</td>
 <td width="50%" align="center"><img src="docs/img/playlist.webp" alt="A playlist that came from Spotify"><br><b>Or make it KAM's own</b>, to shuffle it and to mix it with everything else</td>
 </tr>
+<tr>
+<td colspan="2" align="center"><img src="docs/img/pick.webp" width="840" alt="One song of a playlist at Apple Music, and five recordings of it to choose from"><br><b>Song by song, and you choose.</b> While the other app goes through your playlist, KAM finds up to five recordings of every song. Listen, press the right one, and the next song comes</td>
+</tr>
 </table>
 
 ## In the same room, wherever you are

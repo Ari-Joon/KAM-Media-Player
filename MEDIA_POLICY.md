@@ -13,6 +13,7 @@ This describes the software accurately. It is not legal advice.
 | What their apps play on your computer | They play it themselves, with your subscription. Windows tells every program what it is called and passes on play, pause and next | KAM asks neither of them for anything |
 | Playlists and albums there, by link | The link is kept and opens in their own app. KAM does not read them: both forbid that | Yes |
 | What is in a list at Apple Music | Shown by the small player that Apple hands out for other people's pages, as it is, in a frame of its own. Spotify's is not used: its terms leave out apps that also play from elsewhere | Yes. Apple says nothing of apps |
+| Playlists there, song by song | You play the list in its own app, Windows says what each song is called, and you choose a recording from YouTube or SoundCloud. Every step is a press of yours: KAM never goes through a list by itself | KAM asks neither of them for anything. For the recordings, see above |
 | Playlists there, by file | The copy of their own data that both give to whoever asks for it, read on your computer | Yes |
 | Which songs go together, for ∞ | The open data of ListenBrainz and MusicBrainz, which is in the public domain, one question a second | Yes |
 | How many people are in a band | MusicBrainz' public API, one question a second | Yes |

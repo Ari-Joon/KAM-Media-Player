@@ -67,7 +67,7 @@ player in a frame of its own, as on any page that has one. KAM does not look int
 
 | | What for | What they learn |
 |---|---|---|
-| YouTube | Search, what to finish your words with, songs, covers, songs like this one. A song out of a list you brought over is looked for by its name when it is its turn, and not before | What you search for and play, from your internet address, as if you visited |
+| YouTube | Search, what to finish your words with, songs, covers, songs like this one. A song out of a list you brought over is looked for by its name when it is its turn, or when you come to it while you choose the recordings, and not before | What you search for and play, from your internet address, as if you visited |
 | SoundCloud | Search, songs, covers, songs like this one | The same |
 | ListenBrainz | Which songs go together, for ∞, each time fewer than three are still to come | The names of at most twelve songs: the one that is on, some from your queue, and a few that you love. Where it knows too little, also of those that YouTube or SoundCloud suggest. Nothing that says who you are, but your internet address |
 | MusicBrainz | How many people are in a band | The names of artists |

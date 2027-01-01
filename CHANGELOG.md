@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.5.0 - 2027-01-01
+
+A playlist from Apple Music or Spotify becomes KAM's own, with the recordings that you choose.
+
+### Added
+
+- **Bring a playlist into KAM, song by song.** The button is on the page of every list that you have
+  by link. Play the list in its own app, and KAM shows each song with up to five recordings of it,
+  those of the same length first. Press the right one, or its number: it goes into a playlist of
+  KAM's own, and the app goes on to the next song.
+- **Hear a recording before you take it.** Press its picture. It goes on from the second that the
+  other app is at, and that one waits meanwhile.
+- **Leave songs out, go back to any of them, or look for one in other words.** You can stop at any
+  time and go on another day.
+- **The same for a list that came out of a file**, without another app: *Choose the recordings*, in
+  its menu. What you skip there KAM chooses by itself, as before.
+
 ## 2.4.2 - 2027-01-01
 
 More screen and less iPod.
