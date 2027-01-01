@@ -73,7 +73,7 @@ player in a frame of its own, as on any page that has one. KAM does not look int
 | MusicBrainz | How many people are in a band | The names of artists |
 | Spotify, Apple Music, Deezer, Tidal | The name of a song, when you paste a link to one. Not for a playlist or an album | That link |
 | Apple Music | The songs of a list there, while you have it open or it stands beside the visualisation | Which list you look at, from your internet address. Its player keeps its own cookies, in KAM and nowhere else |
-| GitHub | Whether there is a new version of KAM, when it is opened and every four hours | That somebody at your address has KAM |
+| KAM's own server | Whether there is a new version of KAM, when it is opened and every four hours, and what is new in it | That somebody at your address has KAM, which is not written down |
 | PyPI | Whether there is a new yt-dlp, once a day | That somebody at your address looked |
 | Your session server | Only while you listen together | See below |
 

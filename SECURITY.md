@@ -46,11 +46,13 @@ a copy was tried with one byte changed, with the archive taken apart and packed 
 Python changed, and with an app folder planted beside it: the first three did not open, and the
 fourth was ignored.
 
-**New versions.** KAM looks for them on its page at GitHub, where there are none since
-1 January 2027: it is not offered for download any more. What it fetches, once you press the
-button, has to match the SHA-512 published with it. The installer is **not signed**, so that is
-only as good as the page is. Whoever can publish a release there can put a program on the
-computers of everybody who presses the button.
+**New versions.** KAM looks for them on its own server, fetches them by itself and puts them in
+when it is closed. So nothing may be taken that only claims to be one. What the server says about a
+version, its SHA-512 above all, is signed (Ed25519) with a key that is on its maker's computer and
+not on the server, and the other half of that key is in every copy of KAM. Whoever broke into the
+server could keep a new version from coming, and could not put another program in its place. Who
+had that key could. An older version is never taken for a new one, signed or not. To Windows the
+installer is **not signed**, which is why it warns the first time.
 
 **yt-dlp.** Sites change every few weeks, so once a day KAM looks for a newer yt-dlp on PyPI,
 where it is published, and uses it from the next start. It has to match the SHA-256 that PyPI

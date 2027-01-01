@@ -8,8 +8,9 @@ Windows warns you the first time that it does not know this app. That is because
 signed, which costs money every year. Press **More info** and then **Run anyway**, if the file
 came from somebody you know.
 
-For a new version, go back to the page that you got KAM from and open the file that is there now.
-Your songs, playlists and what ∞ has learned stay.
+That is for once. From then on new versions come by themselves, and go in when you close KAM or press
+the button at the top that has lit up. Only a KAM from before 2.6 cannot do that: go back to the page
+that you got it from, one more time. Your songs, playlists and what ∞ has learned stay.
 
 ## A playlist from Spotify or Apple Music
 

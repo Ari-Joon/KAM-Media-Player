@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.6.0 - 2027-01-01
+
+KAM keeps itself up to date.
+
+### Added
+
+- **New versions come by themselves.** KAM looks for one when it is opened and every four hours, and
+  fetches it while the music plays on. It goes in the next time you close KAM. Or press the button
+  at the top when it lights up: KAM is back in about ten seconds, in the same song.
+- **Only from KAM's maker.** Every new version is signed, and one that is not is never fetched.
+
+### Changed
+
+- KAM asks its own server for new versions, and GitHub for nothing any more.
+
 ## 2.5.0 - 2027-01-01
 
 A playlist from Apple Music or Spotify becomes KAM's own, with the recordings that you choose.
