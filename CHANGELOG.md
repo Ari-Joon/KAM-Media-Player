@@ -1,5 +1,31 @@
 # Changelog
 
+## 2.7.0 - 2027-01-01
+
+A playlist from Apple Music comes over by itself, and KAM asks only where it is not sure.
+
+### Added
+
+- **KAM goes through the playlist by itself.** Press *Bring its songs into KAM* on the page of the
+  list, play a song of it in Apple Music, and KAM takes one after the other, also while you look at
+  other pages or work in another window. *Mute it* keeps Apple Music quiet for as long as it takes.
+  Pause Apple Music, and it stops. Beside Spotify every next stays a press of yours, because its
+  rules are against anything else.
+- **It finds the recordings by itself as well.** One every few seconds, behind everything else, and
+  it goes on with that when you open KAM again. Where it is not sure, the song says *Which one?*, and
+  *Choose* above the list goes through all of those with you.
+- **Swap.** Every song in your lists has a button with two arrows: see what else there is, listen,
+  and press the right one. Or look for it in your own words, or paste its link. *Undo* takes it back.
+- **No song twice.** KAM knows a song that is in the list already, also when it came from somewhere
+  else and is written otherwise. A playlist that is half here only gets what is missing, and KAM says
+  where you stopped. What is in a list twice can be taken out in its menu.
+- **Find them all now**, on the page of a list that came out of a file.
+
+### Changed
+
+- *Choose the recordings* and *Try another recording* are gone. Swapping does both.
+- A clean version, with words left out, is the last choice now, unless your list has that one.
+
 ## 2.6.0 - 2027-01-01
 
 KAM keeps itself up to date.

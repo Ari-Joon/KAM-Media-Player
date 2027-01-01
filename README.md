@@ -67,7 +67,8 @@ learns about you stays on your computer.
 <td width="50%" align="center"><img src="docs/img/playlist.webp" alt="A playlist that came from Spotify"><br><b>Or make it KAM's own</b>, to shuffle it and to mix it with everything else</td>
 </tr>
 <tr>
-<td colspan="2" align="center"><img src="docs/img/pick.webp" width="840" alt="One song of a playlist at Apple Music, and five recordings of it to choose from"><br><b>Song by song, and you choose.</b> While the other app goes through your playlist, KAM finds up to five recordings of every song. Listen, press the right one, and the next song comes</td>
+<td width="50%" align="center"><img src="docs/img/pick.webp" alt="A playlist at Apple Music, and how much of it is in KAM"><br><b>Play it once in its own app, and KAM does the rest.</b> It knows the songs that it has already, finds the others, and asks you only where it is not sure</td>
+<td width="50%" align="center"><img src="docs/img/swap.webp" alt="Five recordings of one song to choose from"><br><b>The wrong one? Swap it.</b> Listen first, look for it in your own words, or paste its link</td>
 </tr>
 </table>
 

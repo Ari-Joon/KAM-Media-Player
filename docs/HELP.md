@@ -17,12 +17,22 @@ that you got it from, one more time. Your songs, playlists and what ∞ has lear
 Paste its link at the top of KAM, and it is in your playlists. Its songs play in their own app then.
 To have it as a playlist of KAM's own:
 
-1. Press *Bring it into KAM, song by song* on its page.
-2. Open it in its own app, switch off shuffle and autoplay there, and play the first song.
-3. Back in KAM, press the recording that you want, or its number. The next song comes by itself.
+1. Press *Bring its songs into KAM* on its page.
+2. Open it in its own app, and switch off shuffle there. At Apple Music switch on repeat, and KAM
+   knows when it is through.
+3. Play a song in it. Beside Apple Music KAM goes on to the next one by itself, every few seconds,
+   and you can look at something else meanwhile. *Mute it* keeps Apple Music quiet until it is
+   through. Pause Apple Music, and it stops. Beside Spotify press *Next song* in KAM: Spotify's rules
+   are against doing it for you.
 
-Press the picture of a recording to hear it first. You can stop at any time: what you have chosen is
-in the list already. Later, play the song after the last one and go on.
+Songs that are in your list already are left out, also when they are written otherwise. If half of it
+is here, KAM says which song was the last one: begin with the one after it, and the new ones come first.
+
+The recordings are looked for behind it, one every few seconds, so that YouTube does not take you for
+a robot. Close KAM if you like: it goes on with that when you open it again.
+
+Where KAM is not sure which recording is the right one, the song says *Which one?* *Choose*, above the
+list, goes through all of those with you.
 
 ## When something is wrong
 
@@ -38,10 +48,12 @@ It does not try to get round it.
 every song, the sites have changed: KAM looks for a newer yt-dlp by itself, and uses it the
 next time it is opened.
 
-**It plays the wrong recording of a song you brought over.** Only its name came with it, and KAM
-takes what fits that name best. *Try another recording*, in the song's menu, takes the next
-best, in every list that the song is in. *Choose the recordings*, in the menu of the list, goes
-through all of them with you.
+**It is the wrong recording of a song.** Swap it: the button with two arrows in its row, or *Swap it
+for another recording* in its menu. Press a picture to hear that one first. If the right one is not
+there, look for it in your own words, or paste its link.
+
+**A song is in a list twice.** *Take out* the second one in the menu of the list, behind the three
+dots. It is there when KAM sees one. A remix and a concert are songs of their own.
 
 **What Spotify or Apple Music plays is not in KAM.** Look in the settings, at the top right,
 whether *Show what Spotify and Apple Music play* is on. While you listen together it is off. In a
@@ -75,4 +87,4 @@ time KAM is opened. It has the names of songs in it, so look before you share it
 | Q, S, E | Up next, shuffle, ∞ |
 | L, T, D | Love it, thumb up, thumb down |
 | Ctrl+K or / | Search |
-| 1 to 5, Enter, 0 | While you choose recordings: that one, the best match, none of them |
+| 1 to 9, Enter | While you choose a recording: that one, the best match |
