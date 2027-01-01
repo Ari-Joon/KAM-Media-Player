@@ -35,10 +35,11 @@ a copy was tried with one byte changed, with the archive taken apart and packed 
 Python changed, and with an app folder planted beside it: the first three did not open, and the
 fourth was ignored.
 
-**New versions.** KAM looks at this repository's releases. What it fetches, once you press
-the button, has to match the SHA-512 published with it. The installer is **not signed**, so
-that is only as good as this repository is. Whoever can publish a release here can put a
-program on the computers of everybody who presses the button.
+**New versions.** KAM looks for them on its page at GitHub, where there are none since
+1 January 2027: it is not offered for download any more. What it fetches, once you press the
+button, has to match the SHA-512 published with it. The installer is **not signed**, so that is
+only as good as the page is. Whoever can publish a release there can put a program on the
+computers of everybody who presses the button.
 
 **yt-dlp.** Sites change every few weeks, so once a day KAM looks for a newer yt-dlp on PyPI,
 where it is published, and uses it from the next start. It has to match the SHA-256 that PyPI

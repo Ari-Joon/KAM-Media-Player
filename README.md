@@ -99,26 +99,19 @@ brought goes too.
 
 It runs beside the sessions, on the same small server.
 
-## Get it
+## Can I have it?
 
-**[Download the installer](https://github.com/Ari-Joon/KAM-Media-Player/releases/latest)**
-for Windows 10 and 11: the file that ends in `setup.exe`, 122 MB. It installs KAM for you
-alone, with a shortcut on the desktop.
+Not from here. KAM is a private project, for its maker and their friends. It is not for
+download, not in any app store and not for sale, its code is not public, and the app does not
+open when somebody has changed it.
 
-Windows warns you the first time that it does not know this app, because it is not signed,
-which costs money every year. Press **More info** and then **Run anyway**. From then on a
-button at the top of KAM says when there is a new version.
-
-This page is for getting KAM and reading about it. Its code is not public, and the app does not
-open when somebody has changed it. If you have it from anywhere else, it is not KAM.
-
-## Before you use it
-
-KAM is free of charge and for private use. It is not in any app store, and there is a
-reason: **there is no free licensed way to the sound of a song.** KAM fetches it with
+There is a reason: **there is no free licensed way to the sound of a song.** KAM fetches it with
 yt-dlp, which YouTube's and SoundCloud's terms do not allow. Not charging for it does not
 change that. [MEDIA_POLICY.md](MEDIA_POLICY.md) says exactly what is done and what is not:
 no accounts, no cookies, no proxies, and nothing that pretends to be somebody else.
+
+If you were given KAM: Windows warns you the first time that it does not know this app, because
+it is not signed, which costs money every year. Press **More info** and then **Run anyway**.
 
 ## When something is wrong
 

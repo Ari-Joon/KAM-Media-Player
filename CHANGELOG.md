@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.2.3 - 2027-01-01
+
+Only KAM Links. The app is the same as 2.2.1.
+
+### Changed
+
+- **The bin is yours alone.** It was on the post, where everybody saw it. Now it comes in a message
+  under the post that only whoever asked for it can see, and after five minutes it goes.
+- **It asks before it takes a post away.** One touch by mistake, and the video was gone for
+  everybody.
+- A link that is simply posted has no bin. Delete your message, and the post goes with it.
+
 ## 2.2.1 - 2027-01-01
 
 Listening together, on an evening when something goes wrong.

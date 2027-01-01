@@ -14,9 +14,11 @@ This describes the software accurately. It is not legal advice.
 | How many people are in a band | MusicBrainz' public API, one question a second | Yes |
 | Videos and pictures in KAM Links | yt-dlp, and then sent to the channel as files | **No**, on most of the sites |
 
-So this is software for private use, by you and your friends. There is an installer on its
-page at GitHub because friends need one. It is not in an app store and is not for sale, and
-that is the reason. **Not charging for it does not change it.** No money
+So this is software for private use, by its maker and their friends. It is not offered for
+download, not in an app store and not for sale, and that is the reason. Courts have decided
+against sites that offered the public such tools, in
+[England in 2021](https://www.scl.org/12206-high-court-orders-isps-to-block-streamrippers-and-cyberlockers/)
+and in [Germany in 2024](https://heise.de/-10179284). **Not charging for it does not change it.** No money
 involved makes trouble much less likely, but the terms are about how the sound is obtained,
 not about who profits.
 
