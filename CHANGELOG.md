@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.3.2 - 2027-01-01
+
+Steady beside every app.
+
+### Fixed
+
+- **The dancers keep their step beside other music apps.** An app may tell Windows where it is in a
+  song as it was a quarter of a second ago, or only in whole seconds, and KAM believed the newest of
+  it. Beside an app that did the first, the picture jumped 29 to 40 times in a minute. Now it is two
+  or three times, in the first seconds, while KAM gets to know the app. Beside one that did the
+  second it was up to a second behind, and now it is 20 ms in a song that begins while KAM is open.
+  Measured with a stand-in for such an app, and not beside Apple Music itself.
+- Pause in an app that counts in whole seconds, and the picture stays where it is.
+- Another recording that is found after the queue has come to its end is played. It waited for play.
+
 ## 2.3.1 - 2027-01-01
 
 Who is on, and what KAM leaves out.
