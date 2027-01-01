@@ -18,18 +18,25 @@ uploaded.
 
 - The window is a web page that can do nothing by itself. It is sandboxed, has no Node.js,
   is refused every permission it asks for, and never goes anywhere else. It may ask the rest
-  of KAM for seventeen named things and no others.
+  of KAM for 22 named things and no others.
 - Its Content Security Policy runs only KAM's own code. Words from outside are put on the
   page as text and never as HTML.
 - Pictures come from three hosts, YouTube's, SoundCloud's and Google's, by way of KAM.
 - Songs are found by yt-dlp in a process of its own, with a Python that comes with KAM and
   takes no notice of any other on the computer.
-- A link opens in your browser, and only if it is `https`.
+- What Spotify, Apple Music and the others play comes from Windows, by way of a small program
+  that comes with KAM. It reads what Windows itself shows beside the volume, and it can press
+  play, pause, next and back there, move to another place, mix, repeat, and turn that app up or
+  down. It has no connection to anything and no other orders.
+- A link opens in your browser, and only if it is `https`. One to a playlist opens Spotify or
+  Apple Music, with an address that KAM writes itself out of what kind of list it is and its
+  number.
 - `kam://join/…` does one thing: it takes the code out of the link, letters and digits only.
 
 **The installed app is sealed.** The program knows the checksum of its own archive, and does not
-open if a byte of it is another one or if something is put in its place. KAM's own Python has to
-lie beside that archive, and is checked against it at the start. There are no developer tools in
+open if a byte of it is another one or if something is put in its place. KAM's own Python and the
+small program that asks Windows have to lie beside that archive, and are checked against it at
+the start. There are no developer tools in
 it, and the ways in that Chromium and Node.js have for another program are shut. On 1 January 2027
 a copy was tried with one byte changed, with the archive taken apart and packed again, with its
 Python changed, and with an app folder planted beside it: the first three did not open, and the

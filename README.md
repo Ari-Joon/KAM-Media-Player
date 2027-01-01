@@ -1,155 +1,138 @@
+<div align="center">
+
+<img src="docs/img/hero.webp" width="880" alt="Stick men dancing under KAM's neon sign in a back street, on a purple highway at sunset, under the sea, at a concert, in an arcade, on the moon and at a funfair">
+
 # KAM Media Player
 
-**A music player that you watch, not just listen to.** A Windows app: search for a
-song, press it, and it plays, with eighteen visualisations that run off a real
-analysis of the track. Friends can join in, and everybody hears the same second and
-sees the same picture.
+**A music player that you watch.**
 
-![KAM playing, with the stick men on a stage](docs/img/player.webp)
+Press play, go full screen, and the song puts on a show: on the beat, in its own colours,<br>
+and the same one for every friend who is listening with you.
 
-I built this for the jam sessions. Putting music on with friends should feel like
-everyone is in the same room around the same speaker, and instead it is a queue with a
-progress bar and a text channel to stare at. The song is shared but the experience is
-not.
+</div>
 
-What I kept coming back to was Windows Media Player. Not the player, the
-visualisers - you would put an album on, go full screen, and watch it. The music
-was doing something to the screen and you would just sit there with it. Nobody
-makes that any more, and nothing makes it for a room of people at once.
+## It has heard the song already
 
-The catch with doing that together is that everyone is watching at the same time.
-Drive the animation from each person's own clock and everybody sees a different
-picture, it carries on moving while the track is paused, and one seek puts the whole
-room out. So nothing here reads the clock on the wall. KAM listens to the whole song
-once, writes down its beats, its drums, its sections, its mood and sixteen bands of its
-spectrum, and every visualisation looks that up by how far into the song it is. Same
-song, same second, same picture, on every screen.
+Before the show begins, KAM listens to the whole song once. It writes down every kick, snare
+and hi-hat, the sections, the mood, and sixteen bands of the spectrum. So it does not react to
+what has just come out of the speakers. It knows that the drop is coming, and the stick men
+crouch for it.
 
-That is the whole idea: press play, go full screen, and everyone is watching the
-same thing.
+<div align="center">
 
-## What it does
+![Nine visualisations of the same seconds of one song: a record, a tunnel, a landscape, a kaleidoscope, a solar system, fireflies, a black hole, bars and ribbons](docs/img/visuals.webp)
 
-| | |
-|:--:|:--:|
-| ![Home](docs/img/home.webp) | ![Search](docs/img/search.webp) |
-| **Carry on** from the second you closed it | **Search** your own music, YouTube and SoundCloud, press a song, hear it |
-| ![Playlists out of a file from Spotify](docs/img/bring.webp) | ![One of them](docs/img/playlist.webp) |
-| **Bring your playlists over** from Spotify and Apple Music | **All of it in one place**: play them, shuffle them, mix them with anything else |
-| ![Listening together](docs/img/together.webp) | ![Pocket size](docs/img/pocket.webp) |
-| **Listen together**: send a code, and anybody can add songs | **Pocket size**: a wheel, a click, and always on top |
+The same six seconds of one song, nine ways. There are **[eighteen](docs/VISUALS.md)**, and every one
+answers a drum within 40 milliseconds.
 
-- **Search and press**, or paste a link: a song or a whole playlist from YouTube or
-  SoundCloud, or a song from Spotify, Apple Music, Deezer or Tidal, whose name is read
-  and looked for.
-- **Your playlists from Spotify and Apple Music.** Both give you a copy of your own playlists
-  when you ask for it. Drop that file on KAM and they are here, liked songs as well, and the
-  search looks in them too. KAM finds each song when it is its turn, and you sign in to
-  nothing. A library out of iTunes, a table, or a text with a song on every line works too.
-- **A queue, favourites, playlists, shuffle and loop**, one song blended into the next,
-  every song at the same loudness, and more songs like these when the queue runs out.
-- **Pocket size** is an iPod that stays on top of everything else. Turn the wheel for the
-  volume, press the middle for the next visualisation, hold it for your music.
-- **Listen together** with up to 24 people. Everybody's own KAM plays the song and a small
-  server keeps them in step: 4 to 17 milliseconds apart, measured.
-- **Nothing is stored.** A song has a file while it is on, next, or was just on. What stays
-  is yours, on your computer: favourites, playlists and what you played.
-- **No account, no advertising, no telemetry.** [PRIVACY.md](PRIVACY.md) says who is asked
-  what.
-- The media keys, Windows' own media panel, and a button at the top when there is a new
-  version.
+</div>
 
-## The stick men know who is singing
+## It knows who is singing
 
 ![Nine acts, dressed as themselves](docs/img/stickmen-acts.webp)
 
-227 acts are dressed as themselves and everybody else gets clothes of their own. Whoever
-sings is in front with a microphone, a band has its instruments, and the dancers are
-behind them and dimmed. There are 289 dances in 20 styles, and every song is choreographed
-before it starts: a dance for the chorus that comes back every time, everybody down before
-the drop, and a pose to finish on. More than a hundred songs have a dance of
-their own, and get it.
+227 acts are dressed as themselves, and everybody else gets an outfit of their own. Whoever
+sings is in front with the microphone, a band brings its instruments, and the dancers are
+behind them. Every song is choreographed before it starts: one dance for the chorus, every time
+it comes back, everybody down before the drop, and a pose to finish on.
 
-![Nine of the dances: a tango, a hopak, a conga, a kick line, a hornpipe, cheerleaders, a swan, canes and the Y.M.C.A.](docs/img/stickmen-dances.webp)
+<table>
+<tr>
+<td width="50%" align="center"><img src="docs/img/stickmen-dances.webp" alt="Nine of the dances"><br><b>289 dances</b> in 20 styles. More than a hundred songs have one of their own, and get it</td>
+<td width="50%" align="center"><img src="docs/img/stickmen-stages.webp" alt="Twenty-five of the places they dance in"><br><b>50 places</b> to dance in: a rooftop, a reef, a castle, the moon</td>
+</tr>
+</table>
 
-![Twenty-five of the fifty places they dance in](docs/img/stickmen-stages.webp)
+## ∞ knows what comes next
 
-The other seventeen, with what each one does and why, are in
-**[the gallery](docs/VISUALS.md)**. Here are six:
+![KAM with songs that ∞ chose, and beside each of them the reason](docs/img/endless.webp)
 
-| | |
-|:--:|:--:|
-| ![Vinyl](docs/img/vinyl.webp) | ![Terrain](docs/img/terrain.webp) |
-| **Vinyl** - the song as a record, its own loudness cut into the grooves | **Terrain** - the song as a landscape, flown over as it is heard |
-| ![Alchemy](docs/img/alchemy.webp) | ![Kaleidoscope](docs/img/kaleidoscope.webp) |
-| **Alchemy** - matter falling into a black hole | **Kaleidoscope** - coloured glass, a piece for each band |
-| ![Fireflies](docs/img/fireflies.webp) | ![Aurora](docs/img/aurora.webp) |
-| **Fireflies** - they gather into figures when the song gets loud | **Aurora** - curtains of light over a frozen lake |
+Press ∞ and the music does not run out. It begins with what people play in the same sitting as
+this song, and from there it learns you: a thumb up brings more like it, a thumb down and it
+never comes again, and it notices what you hear to the end and what you skip. Beside every song
+it says why it is there.
 
-Every song and cover in these pictures is made up or KAM's own.
+No slowed-down copies, no one-hour mixes, and not the same band six times in a row. What it
+learns about you stays on your computer.
 
-## KAM Links, the Discord half
+## All your music in one place
 
-KAM began as an Activity inside Discord. Playing music there needed a server, and
-YouTube refuses servers, so the music moved to the app. What stayed is a small bot with one
-job: **paste a link to a post, and its video or its pictures are there in the chat.** TikTok,
-Instagram, Threads, X, Bluesky and Pinterest by themselves, and Facebook's videos. Snapchat,
-Tumblr and Reddit when asked with `/kam`, and with less luck. Delete your message and what it
-brought goes too.
+<table>
+<tr>
+<td width="50%" align="center"><img src="docs/img/apps.webp" alt="A song that Spotify plays, in KAM"><br><b>Playing in Spotify or Apple Music?</b> KAM puts on the whole show for it, and KAM's buttons work there</td>
+<td width="50%" align="center"><img src="docs/img/search.webp" alt="Searching all of it at once"><br><b>One search</b> through your own lists, YouTube and SoundCloud</td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="docs/img/bring.webp" alt="Two ways to bring a playlist"><br><b>Paste the link of a playlist</b>, and that is all. No passwords: you stay signed in where you are</td>
+<td width="50%" align="center"><img src="docs/img/playlist.webp" alt="A playlist that came from Spotify"><br><b>Or make it KAM's own</b>, to shuffle it and to mix it with everything else</td>
+</tr>
+</table>
 
-It runs beside the sessions, on the same small server.
+## In the same room, wherever you are
+
+![Three people listening together](docs/img/together.webp)
+
+Send a code, and up to 24 people hear the same second and see the same picture. Everybody can
+add songs. They are **4 to 17 milliseconds** apart, and that is what sound itself needs to cross a
+room.
+
+## And it fits in a corner
+
+![Pocket size](docs/img/pocket.webp)
+
+A wheel that clicks. Turn it for the volume, press the middle for the next visualisation, hold
+it for your music. It stays on top of everything else.
+
+## What it does not do
+
+- **No account, no advertising, no telemetry.** [Who is asked what](PRIVACY.md).
+- **It keeps no songs.** A song is gone once it has been played. Your favourites, your playlists
+  and what ∞ has learned are yours, on your computer.
+- **No gaps and no jumps in loudness.** One song blends into the next, all of them as loud as each
+  other.
+- **Nothing flashes** more than broadcasters allow.
+
+## Why
+
+I built this for the jam sessions. Putting music on with friends should feel like everyone is in
+the same room around the same speaker, and instead it is a queue with a progress bar and a text
+channel to stare at.
+
+What I kept coming back to was Windows Media Player. Not the player, the visualisers: you would
+put an album on, go full screen, and watch it. The music was doing something to the screen and
+you would just sit there with it. Nobody makes that any more, and nothing makes it for a room of
+people at once.
+
+## KAM Links
+
+KAM began inside Discord, and a small bot stayed there with one job: **send it a link to a post,
+and the video or the pictures are there in the chat.** TikTok, Instagram, Threads, X, Bluesky,
+Pinterest and more. Only whoever asked for something sees the button that takes it back.
 
 ## Can I have it?
 
-Not from here. KAM is a private project, for its maker and their friends. It is not for
-download, not in any app store and not for sale, its code is not public, and the app does not
-open when somebody has changed it.
+Not from here. KAM is a private project, for its maker and a few friends: not for download, not
+in a store, not for sale, and its code is not public. There is no free licensed way to the sound
+of a song, and as long as that is so it stays that way. [The media policy](MEDIA_POLICY.md) says
+where everything comes from.
 
-There is a reason: **there is no free licensed way to the sound of a song.** KAM fetches it with
-yt-dlp, which YouTube's and SoundCloud's terms do not allow. Not charging for it does not
-change that. [MEDIA_POLICY.md](MEDIA_POLICY.md) says exactly what is done and what is not:
-no accounts, no cookies, no proxies, and nothing that pretends to be somebody else.
+**Did somebody give you KAM?** [Here is some help with it](docs/HELP.md).
 
-If you were given KAM: Windows warns you the first time that it does not know this app, because
-it is not signed, which costs money every year. Press **More info** and then **Run anyway**.
+<details>
+<summary>The small print</summary>
 
-## When something is wrong
+<br>
 
-**A song takes several seconds to start.** YouTube says where some songs are and opens
-them only after as long as an advertisement would have taken. KAM waits for that, and looks
-for the same recording on SoundCloud meanwhile. Whichever comes first is played.
+[What changed when](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Security](SECURITY.md) ·
+[Media policy](MEDIA_POLICY.md) · [Terms for whoever runs a server](APP_TERMS.md) ·
+[Licence](LICENSE) · [What KAM is made with](THIRD_PARTY_NOTICES.md)
 
-**YouTube asks to check that you are not a robot.** That is about your internet connection
-and wears off by itself. KAM leaves YouTube alone for a while and plays from SoundCloud.
-It does not try to get round it.
-
-**A song cannot be had.** KAM says why and goes on with the next one. If that happens with
-every song, the sites have changed: KAM looks for a newer yt-dlp by itself, and uses it the
-next time it is opened.
-
-**It plays the wrong recording of a song you brought over.** Only its name came with it, and KAM
-takes what fits that name best. *Try another recording*, in the song's menu, takes the next
-best, in every list that the song is in.
-
-**It says that a part of it is missing, or is not as it was made.** Install it again. Your
-songs and playlists stay.
-
-**Anything else** is in `%APPDATA%\KAM Media Player\log.txt`, which starts empty each
-time KAM is opened. It has the names of songs in it, so look before you share it. Then
-[say what happened](https://github.com/Ari-Joon/KAM-Media-Player/issues).
-
-## More to read
-
-- [docs/VISUALS.md](docs/VISUALS.md): the eighteen visualisations
-- [MEDIA_POLICY.md](MEDIA_POLICY.md): where the sound, the videos and the pictures come from
-- [PRIVACY.md](PRIVACY.md): what is kept, and who is asked what
-- [SECURITY.md](SECURITY.md): what is guarded against, and how to report a hole
-- [APP_TERMS.md](APP_TERMS.md): terms for whoever runs a server for others
-- [CHANGELOG.md](CHANGELOG.md): what changed when
-- [LICENSE](LICENSE): what you may do with it, and what needs asking first
-- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): what KAM is made with
+Every title and every cover in these pictures is made up or KAM's own. The nine acts are drawn
+after the real ones, who have nothing to do with KAM.
 
 Discord, YouTube, SoundCloud, Apple Music, iTunes, Spotify, Deezer, Tidal, TikTok, Instagram,
-iPod, Windows and Windows Media Player are trademarks of their respective owners. KAM is
-not affiliated with or endorsed by any of them, nor by any artist whose clothes a stick man
-wears.
+Threads, X, Bluesky, Pinterest, Windows and Windows Media Player are trademarks of their
+respective owners. KAM is not affiliated with or endorsed by any of them, nor by any artist whose
+clothes a stick man wears.
+
+</details>

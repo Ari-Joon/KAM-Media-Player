@@ -27,8 +27,9 @@ and nothing here excludes what the law does not let anybody exclude.
 
 Whoever runs the server may leave out anybody, for the sake of others, of the server or of the
 sites it asks. Send questions and complaints to them, and requests to take something down. For
-something in a channel there is a quicker way: whoever posted the link can take it back for five
-minutes, with the button under it, and whoever may manage messages there can delete it at any time.
+something in a channel there is a quicker way: whoever asked for it with `/kam` can take it back for
+five minutes, with a button that nobody else sees, whoever posted a link can delete that message at
+any time, and what it brought goes too, and whoever may manage messages there can delete either.
 
 What is kept, and by whom, is in [PRIVACY.md](PRIVACY.md).
 

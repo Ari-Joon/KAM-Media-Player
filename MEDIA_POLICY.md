@@ -10,7 +10,10 @@ This describes the software accurately. It is not legal advice.
 | The sound of a song from SoundCloud | yt-dlp | **No** |
 | Search on both, covers, songs like this one | The same way their own pages ask | Not offered for this |
 | Spotify, Apple Music, Deezer, Tidal | The name of a pasted song, from the address each offers for that | Yes. No sound is taken from them |
-| Playlists from Spotify and Apple Music | The copy of their own data that both give to whoever asks for it, read as a file. KAM asks neither of them for anything | Yes |
+| What their apps play on your computer | They play it themselves, with your subscription. Windows tells every program what it is called and passes on play, pause and next | KAM asks neither of them for anything |
+| Playlists and albums there, by link | The link is kept and opens in their own app. KAM does not read them: both forbid that | Yes |
+| Playlists there, by file | The copy of their own data that both give to whoever asks for it, read on your computer | Yes |
+| Which songs go together, for ∞ | The open data of ListenBrainz and MusicBrainz, which is in the public domain, one question a second | Yes |
 | How many people are in a band | MusicBrainz' public API, one question a second | Yes |
 | Videos and pictures in KAM Links | yt-dlp, and then sent to the channel as files | **No**, on most of the sites |
 
@@ -36,6 +39,10 @@ beats, sections and levels, from which no sound can be made again.
 
 In a session every listener's own KAM does this for itself. No sound passes from one to
 another, or through the server.
+
+While another app plays, its sound is its own, from beginning to end. KAM does not record it,
+listen to it or change it. To draw such a song, KAM fetches its own copy of it from YouTube or
+SoundCloud, as in the first lines of the table, and listens to that.
 
 ## What KAM Links does
 

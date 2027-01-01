@@ -25,6 +25,13 @@ the newest. They run as a program of their own that KAM starts. KAM fetches newe
 yt-dlp by itself. mutagen, which yt-dlp writes covers into files with, is left out: KAM keeps
 no files.
 
+## What ∞ goes by
+
+Which songs go together, what kind of music they are and how many people know them comes from
+[ListenBrainz](https://listenbrainz.org) and [MusicBrainz](https://musicbrainz.org), by the
+MetaBrainz Foundation and everybody who gives their evenings to it. The data is in the public
+domain (CC0). None of it is in KAM: it asks, and forgets the answers when it is closed.
+
 ## On the server
 
 | | Version | Licence |

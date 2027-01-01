@@ -14,7 +14,7 @@ In `%APPDATA%\KAM Media Player`, and nowhere else:
 
 | | |
 |---|---|
-| `library.json` | Favourites, playlists, also those you brought over, the last 300 songs played, your settings, the name you chose for sessions, what was on when you closed it, and where its window was |
+| `library.json` | Favourites, playlists, also those you brought over and the links to those that play elsewhere, the last 300 songs played, what ∞ has learned, your settings, the name you chose for sessions, what was on when you closed it, and where its window was |
 | `artists.json` | How many people are in the bands you have played, for 60 days |
 | `visuals` | What was worked out about the songs you heard last, for their visualisations: numbers, not sound, and never more than 25MB |
 | `finder` | A newer yt-dlp than the one it came with, when there is one |
@@ -30,6 +30,25 @@ Uninstalling KAM leaves its folder, so that your playlists are there if you come
 Delete the folder and everything is gone. **Look before you share it**: it is a record of
 what you listen to.
 
+### What ∞ learns
+
+Your thumbs, your hearts, and of the last 600 songs which you heard to the end and which you
+skipped. KAM works out from that what to play next, on your computer, and it goes nowhere. It
+learns nothing from what the others do in a session. **Start again** in the settings forgets
+all of it at once.
+
+### What your other apps play
+
+Windows knows what each app on your computer is playing, and shows it beside the volume. KAM
+reads the same: what the song is called, who it is by, its album and cover, and where in it you
+are. In a browser it takes only what has a square cover, as music does and videos do not. You can
+switch this off in the settings, and then KAM does not ask Windows at all.
+
+Nobody learns of it, with one exception. A visualisation needs the sound of a song, and KAM does
+not touch the sound of another app. So while you are looking at one, KAM finds that song by its
+name at YouTube or SoundCloud, as it does with every other. With the visualisation set to *None*
+or the window out of sight it does not.
+
 ### What you bring over
 
 A file from Spotify, Apple or anywhere else is read on your computer and goes nowhere. Such a
@@ -40,14 +59,18 @@ long they are. It keeps no copy of the file and does not change it.
 KAM has no way into your account there: you ask for the file on Spotify's or Apple's own page,
 in your own browser.
 
+Of a playlist that you give it as a link, KAM keeps that link and the name you gave it. It opens
+in the app it is from, and KAM does not look into it.
+
 ### Whom it asks
 
 | | What for | What they learn |
 |---|---|---|
 | YouTube | Search, what to finish your words with, songs, covers, songs like this one. A song out of a list you brought over is looked for by its name when it is its turn, and not before | What you search for and play, from your internet address, as if you visited |
 | SoundCloud | Search, songs, covers, songs like this one | The same |
+| ListenBrainz | Which songs go together, for ∞, each time fewer than three are still to come | The names of at most twelve songs: the one that is on, some from your queue, and a few that you love. Where it knows too little, also of those that YouTube or SoundCloud suggest. Nothing that says who you are, but your internet address |
 | MusicBrainz | How many people are in a band | The names of artists |
-| Spotify, Apple Music, Deezer, Tidal | The name of a song, when you paste a link to one | That link |
+| Spotify, Apple Music, Deezer, Tidal | The name of a song, when you paste a link to one. Not for a playlist or an album | That link |
 | GitHub | Whether there is a new version of KAM, when it is opened and every four hours | That somebody at your address has KAM |
 | PyPI | Whether there is a new yt-dlp, once a day | That somebody at your address looked |
 | Your session server | Only while you listen together | See below |

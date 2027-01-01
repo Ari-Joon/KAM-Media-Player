@@ -1,5 +1,37 @@
 # Changelog
 
+## 2.3.0 - 2027-01-01
+
+What you play in Spotify and Apple Music is in KAM, and ∞ chooses what comes next.
+
+### Added
+
+- **∞, beside repeat.** When the queue comes to its end, songs that you will like go on behind it.
+  KAM goes by the song that is on, by what you put into the queue, and by a few that you love, and
+  it says of each song why it is there. It leaves out covers, slowed versions and mixes of an
+  hour, what you have only just heard, and the same artist over and over.
+- **A thumb up and a thumb down**, beside the heart and in the pocket player. The heart keeps a song,
+  the thumbs teach ∞. A thumb down skips the song as well, and Undo takes you back to where you
+  were. KAM also notices what you hear to the end and what you skip. It all stays on your
+  computer, and *Start again* in the settings forgets it.
+- **What Spotify and Apple Music play is shown in KAM**, with its visualisations, and KAM's buttons
+  work there. Press play in the app you pay for. You sign in to nothing, and the sound stays that
+  app's own. Your queue in KAM waits meanwhile, and goes on when you want it to. Other music
+  apps and browsers work as well.
+- **Paste the link of a playlist or an album** at Spotify or Apple Music. It stays with your
+  playlists, opens in its own app, and every song comes from there.
+
+### Changed
+
+- "More like this" goes by that one song, and then goes on for as long as ∞ is switched on.
+- Music from the KAM that was on Discord is not offered any more.
+
+### Fixed
+
+- "Feather" had a guest called "her", who got a microphone.
+- "Kerala" by Bonobo came back as "Kerala/Headlock" by Bonobo and Imogen Heap, which is two songs
+  in one and just as long.
+
 ## 2.2.3 - 2027-01-01
 
 Only KAM Links. The app is the same as 2.2.1.
