@@ -1,5 +1,25 @@
 # Changelog
 
+## 2.3.1 - 2027-01-01
+
+Who is on, and what KAM leaves out.
+
+### Changed
+
+- **"Get Lucky - Daft Punk" is by Daft Punk.** Fans often write the song first. KAM took "Get Lucky"
+  for whoever sings it, so nobody on the stage had a helmet, and ∞ knew nothing that goes with it.
+  (G)I-DLE and V are called by their names as well.
+- ∞ leaves out more of what is not the song itself: remixes, sped up versions, mash-ups and covers
+  that say so without any brackets.
+- The cards at the top of the home page say what the song is called, and not who put it there.
+- KAM notes in its log how Spotify, Apple Music and other apps say where they are in a song, and
+  never what they play. If the picture is not with the music, it is there to see why.
+
+### Fixed
+
+- Skip a song before it has loaded, and go back to it: its first seconds were missing, and in a
+  session everybody could be left in silence.
+
 ## 2.3.0 - 2027-01-01
 
 What you play in Spotify and Apple Music is in KAM, and ∞ chooses what comes next.

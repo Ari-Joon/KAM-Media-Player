@@ -18,7 +18,7 @@ In `%APPDATA%\KAM Media Player`, and nowhere else:
 | `artists.json` | How many people are in the bands you have played, for 60 days |
 | `visuals` | What was worked out about the songs you heard last, for their visualisations: numbers, not sound, and never more than 25MB |
 | `finder` | A newer yt-dlp than the one it came with, when there is one |
-| `log.txt` | What it did since it was opened, and what went wrong, with the names of songs. Empty again at the next start |
+| `log.txt` | What it did since it was opened, and what went wrong, with the names of songs. How often other music apps said where they are in a song, and not which one it was. Empty again at the next start |
 
 The rest of that folder is Chromium's own: compiled code, and covers it has shown.
 
