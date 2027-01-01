@@ -81,7 +81,9 @@ room.
 ![Pocket size](docs/img/pocket.webp)
 
 A wheel that clicks. Turn it for the volume, press the middle for the next visualisation, hold
-it for your music. It stays on top of everything else.
+it for your music. After three seconds nothing is left on its screen but the picture. Pull at an
+edge and all of it grows, pull at the screen and only that does. It stays on top of everything
+else.
 
 ## What it does not do
 

@@ -1,5 +1,29 @@
 # Changelog
 
+## 2.4.2 - 2027-01-01
+
+More screen and less iPod.
+
+### Added
+
+- **The iPod is as large as you pull it.** At any edge or corner: it keeps its shape, and everything
+  on it grows with it. Small, Medium and Large are in its list as well.
+- **So is its screen.** Pull at the bar below it, and the wheel makes room. Pressed twice, it is as
+  it was. KAM remembers both.
+
+### Changed
+
+- **Its screen reaches down to the middle of it**, and the wheel is a little smaller for that.
+- **After three seconds only the picture is left.** The song, the thumbs and the line below them
+  fade away. They are back when the mouse passes over the screen or another song begins, and they
+  stay while it is paused.
+
+### Fixed
+
+- Between two screens of which Windows enlarges one, the iPod opened half as large again as it
+  should be, 510 points wide rather than 332, with everything on it as small as ever. The whole of
+  KAM came back too large in the same way. Windows had enlarged them twice.
+
 ## 2.4.1 - 2027-01-01
 
 ### Fixed
