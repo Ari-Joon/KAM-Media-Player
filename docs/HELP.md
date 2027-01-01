@@ -39,14 +39,30 @@ list, goes through all of those with you.
 KAM plays on a Roku, or on a television with Roku in it, that is on the same Wi-Fi as your computer.
 
 1. Press the button with the television, at the top of KAM, and then *Set it up*.
+2. On the Roku: *Settings*, *System*, *Advanced system settings*, *Control by mobile apps*, *Network
+   access*, *Enabled*. Without it nothing in your Wi-Fi may open an app there. With it everything in
+   your Wi-Fi may, like a second remote, and you can set it back at any time.
+3. Press *Show it on the TV* in KAM and add **Media Assistant** there. It is a free app that plays what
+   it is told to, and it is not from KAM.
+4. Press *Play*.
+
+Once only. After that it is the button with the television and *Play*. Your computer makes what you see,
+so leave it on, with KAM open. Its window may be small. You choose the songs there, and Play on the
+remote pauses. To hear it on the computer again, press the button and *Play here again*.
+
+### KAM's own app on the Roku
+
+It has your playlists and a search on the television, and more on the remote. A Roku only takes it in
+developer mode, which is free and meant for trying out apps.
+
+1. In KAM, where it says how to get the Roku ready, press *Or KAM's own app*.
 2. Press on the Roku's own remote: Home three times, Up twice, Right, Left, Right, Left, Right. The
-   Roku shows a page for developers. That is free, and how a Roku takes an app from your own computer.
+   Roku shows a page for developers.
 3. Choose *Enable installer and restart* there, read what Roku wants you to agree to, and choose a
    password. The Roku starts again.
 4. Type that password in KAM. It puts KAM on the Roku and opens it.
 
-Once only. Then KAM is on the Roku with its own picture, and the button in KAM opens it as well. Your
-computer makes what you see, so leave it on, with KAM open. Its window may be small.
+Then KAM is on the Roku with its own picture, and the button in KAM opens it as well.
 
 | On the remote | |
 | --- | --- |
@@ -55,8 +71,6 @@ computer makes what you see, so leave it on, with KAM open. Its window may be sm
 | Down, or Play | Pause, and on |
 | OK | Another visualisation. It is there after about five seconds, so that the music need not stop |
 | ✱ | Love it, thumbs, shuffle, repeat, ∞ |
-
-To hear it on the computer again, press the button with the television and *Play here again*.
 
 ## When something is wrong
 
@@ -67,6 +81,10 @@ Windows, and tick both boxes of KAM Media Player.
 
 **The button finds no Roku.** Some Wi-Fi does not let devices find each other. Type its address
 instead: it is on the Roku, under Settings, Network, About.
+
+**The Roku is in developer mode, and KAM cannot put its app there.** On many Rokus with Roku OS 16 the
+page for it does not come up. Starting again, another password, and switching the mode off and on have
+not helped anybody so far, and it is Roku's to repair. The way with Media Assistant does not need it.
 
 **KAM is gone from the Roku.** It holds one app that was put on it like this, and another one has
 taken its place. Put KAM on it again.

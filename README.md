@@ -84,9 +84,10 @@ room.
 
 ![KAM on a television: the stick men with the song below them, and its menu](docs/img/tv.webp)
 
-A computer draws it, and the television in the living room shows it. KAM has an app of its own for
-Roku, with the same stick men in Full HD and your music in its menu. The remote is enough: left and
-right for the songs, OK for the next visualisation.
+A computer draws it, and the television in the living room shows it, if there is a Roku in it or beside
+it: the same stick men in Full HD, with the sound out of the television. A free app from Roku's store is enough. Or put
+KAM's own there, with your music in its menu and everything on the remote: left and right for the
+songs, OK for the next visualisation.
 
 ## And it fits in a corner
 

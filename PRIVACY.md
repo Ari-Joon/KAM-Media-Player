@@ -57,6 +57,10 @@ else. The picture and the sound go from your computer to the Roku over your own 
 at a time, and are kept by neither. What you press there and search for goes to your computer. The
 Roku itself may tell Roku that an app is open on it, and for how long: that is in their notice.
 
+Media Assistant is somebody else's app. KAM tells it an address in your own network and that what is
+there comes from KAM Media Player, and not what a song is called. Its [source](https://github.com/MedievalApple/Media-Assistant) is
+public, and the version that was read for this, 1.3.1, asks nobody but that address for anything.
+
 ### What you bring over
 
 A file from Spotify, Apple or anywhere else is read on your computer and goes nowhere. Such a

@@ -37,11 +37,14 @@ uploaded.
   number.
 - **On your home network KAM can be reached only once you have put it on a television.** Then it waits
   at one port, 47800 if that is free, for whoever knows an address with 128 random bits in it. KAM
-  writes that address into the app that it gives the Roku, and everybody else gets the same answer as
-  if nothing were there. Other addresses than those of a home network are not let in at all. Who has
+  writes that address into the app that it gives the Roku, or tells it to Media Assistant there, and
+  everybody else gets the same answer as if nothing were there. Other addresses than those of a home network are not let in at all. Who has
   that address can do what the remote can: play, search, look at your lists, and watch. It is not
   encrypted, as a Roku app and a computer at home have no way to prove to each other who they are.
   Whoever can listen in on your Wi-Fi can see what you see.
+- Media Assistant needs *Control by mobile apps* on the Roku to be *Enabled*. Everything in your Wi-Fi can
+  then open apps on that Roku and press its buttons, and nothing outside of it can. Set it back to
+  *Limited* when you do not play KAM there.
 - The password that you chose on the Roku goes to that Roku, hashed as its page asks for it, and is
   not kept.
 - `kam://join/…` does one thing: it takes the code out of the link, letters and digits only.

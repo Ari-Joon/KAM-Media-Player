@@ -1,5 +1,32 @@
 # Changelog
 
+## 2.8.1 - 2027-01-01
+
+KAM on a Roku, without developer mode.
+
+### Added
+
+- **A Roku needs no developer mode any more.** On many Rokus with Roku OS 16 the page that takes an app
+  out of your own computer does not come up, whatever one does. Media Assistant, a free app in Roku's
+  own store that is not from KAM, shows the same film without it. The button with the television says
+  what to do, sees when it is done, and opens the store on the television at the right place. So far
+  it was tried with a Roku made up on the computer after that app's public source, and not on a real one.
+- **What is playing is written into that film**, as a song begins, and what comes next shortly before
+  it ends. You choose the songs on the computer, and play on the remote pauses.
+- **Press the bar on the iPod's screen to go to that part of the song**, or pull along it. It says
+  where you would be.
+
+### Fixed
+
+- **A password for the Roku could not be typed**: an m in it turned the sound off and never got into the
+  box, and so did every other letter that is a shortcut.
+- **A Roku that refuses one question hangs up**, and KAM asked the next one into the dead line. Every
+  second time it said that the Roku does not answer.
+- **Where the Roku lets nobody put an app on it, KAM says so**, and that it is not your password.
+- **On a television the song no longer jumps ahead** when KAM makes the picture smaller in the middle of
+  it. It left out as many seconds as the television had waited for up to then.
+- A song that ended while you held the bar no longer makes the next one begin in its middle.
+
 ## 2.8.0 - 2027-01-01
 
 KAM on the television.
