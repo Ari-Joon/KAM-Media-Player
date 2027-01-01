@@ -18,7 +18,7 @@ uploaded.
 
 - The window is a web page that can do nothing by itself. It is sandboxed, has no Node.js,
   is refused every permission it asks for, and never goes anywhere else. It may ask the rest
-  of KAM for 22 named things and no others.
+  of KAM for 24 named things and no others.
 - Its Content Security Policy runs only KAM's own code. Words from outside are put on the
   page as text and never as HTML.
 - What is in a list at Apple Music is shown by Apple's own player, in a frame that has nothing to
@@ -35,6 +35,15 @@ uploaded.
 - A link opens in your browser, and only if it is `https`. One to a playlist opens Spotify or
   Apple Music, with an address that KAM writes itself out of what kind of list it is and its
   number.
+- **On your home network KAM can be reached only once you have put it on a television.** Then it waits
+  at one port, 47800 if that is free, for whoever knows an address with 128 random bits in it. KAM
+  writes that address into the app that it gives the Roku, and everybody else gets the same answer as
+  if nothing were there. Other addresses than those of a home network are not let in at all. Who has
+  that address can do what the remote can: play, search, look at your lists, and watch. It is not
+  encrypted, as a Roku app and a computer at home have no way to prove to each other who they are.
+  Whoever can listen in on your Wi-Fi can see what you see.
+- The password that you chose on the Roku goes to that Roku, hashed as its page asks for it, and is
+  not kept.
 - `kam://join/…` does one thing: it takes the code out of the link, letters and digits only.
 
 **The installed app is sealed.** The program knows the checksum of its own archive, and does not

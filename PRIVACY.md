@@ -17,6 +17,7 @@ In `%APPDATA%\KAM Media Player`, and nowhere else:
 | `library.json` | Favourites, playlists, also those you brought over and the links to those that play elsewhere, the last 300 songs played, what ∞ has learned, your settings, the name you chose for sessions, what was on when you closed it, and where its window was |
 | `artists.json` | How many people are in the bands you have played, for 60 days |
 | `visuals` | What was worked out about the songs you heard last, for their visualisations: numbers, not sound, and never more than 25MB |
+| `tv.json` | Once KAM is on a television: what that Roku is called and where it is on your network, the address that it finds KAM at, and how large a picture your computer can make. Not its password |
 | `finder` | A newer yt-dlp than the one it came with, when there is one |
 | `log.txt` | What it did since it was opened, and what went wrong, with the names of songs. How often other music apps said where they are in a song, and not which one it was. Empty again at the next start |
 
@@ -48,6 +49,13 @@ Nobody learns of it, with one exception. A visualisation needs the sound of a so
 not touch the sound of another app. So while you are looking at one, KAM finds that song by its
 name at YouTube or SoundCloud, as it does with every other. With the visualisation set to *None*
 or the window out of sight it does not.
+
+### What is on your television
+
+KAM looks for a Roku only when you press the button for it, and it asks your home network and nobody
+else. The picture and the sound go from your computer to the Roku over your own Wi-Fi, a few seconds
+at a time, and are kept by neither. What you press there and search for goes to your computer. The
+Roku itself may tell Roku that an app is open on it, and for how long: that is in their notice.
 
 ### What you bring over
 

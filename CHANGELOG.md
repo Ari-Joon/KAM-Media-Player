@@ -1,5 +1,32 @@
 # Changelog
 
+## 2.8.0 - 2027-01-01
+
+KAM on the television.
+
+### Added
+
+- **KAM on a Roku**, or on a television with Roku in it. It is an app of its own there. Your computer
+  draws the show and plays the song, and the Roku shows it, over the Wi-Fi at home: the stick men and
+  every other visualisation in Full HD, with the sound out of the television.
+- **The button with the television**, at the top, finds the Roku and says what to press on its remote
+  the first time. After that KAM is on it like any other app, and the button opens it there.
+- **The remote works like the iPod.** Up is the menu, left and right are the song before and the next
+  one, and go through the song while they are held. Down is pause, and OK another visualisation.
+- **Your music is in the menu there**: search, favourites, playlists and what comes next. ✱ has the
+  heart, the thumbs, shuffle, repeat and ∞.
+- **It keeps your place.** Turn the television off and the song waits where you heard it last. Open
+  KAM there again within twenty minutes and it goes on.
+- **It fits what the computer can do.** With something else keeping it busy, a heavy visualisation is
+  drawn half as often, and only then does the picture get smaller. Later it is large again.
+
+Your computer has to be on, with KAM open. What Spotify or Apple Music plays stays on the computer.
+
+### Changed
+
+- **Alchemy is less than half the work for your graphics card**, and Terrain, Fireflies, Rain and
+  Pulse are a quarter to a third less. They look the same.
+
 ## 2.7.1 - 2027-01-01
 
 Songs are not skipped any more.

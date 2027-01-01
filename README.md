@@ -80,6 +80,14 @@ Send a code, and up to 24 people hear the same second and see the same picture. 
 add songs. They are **4 to 17 milliseconds** apart, and that is what sound itself needs to cross a
 room.
 
+## On the big screen
+
+![KAM on a television: the stick men with the song below them, and its menu](docs/img/tv.webp)
+
+A computer draws it, and the television in the living room shows it. KAM has an app of its own for
+Roku, with the same stick men in Full HD and your music in its menu. The remote is enough: left and
+right for the songs, OK for the next visualisation.
+
 ## And it fits in a corner
 
 ![Pocket size](docs/img/pocket.webp)
@@ -137,7 +145,7 @@ Every title and every cover in these pictures is made up or KAM's own. The nine 
 after the real ones, who have nothing to do with KAM.
 
 Discord, YouTube, SoundCloud, Apple Music, iTunes, Spotify, Deezer, Tidal, TikTok, Instagram,
-Threads, X, Bluesky, Pinterest, Windows and Windows Media Player are trademarks of their
+Threads, X, Bluesky, Pinterest, Roku, Windows and Windows Media Player are trademarks of their
 respective owners. KAM is not affiliated with or endorsed by any of them, nor by any artist whose
 clothes a stick man wears.
 

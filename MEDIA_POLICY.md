@@ -16,6 +16,7 @@ This describes the software accurately. It is not legal advice.
 | Playlists there, as a list of KAM's own | You play your list in its own app, Windows says what each song is called, and KAM looks for a recording on YouTube or SoundCloud. Beside Apple Music KAM presses next by itself for as long as you have it go through the list. Beside Spotify every next is a press of yours, and nothing is written down while you are not on that page | **Not clear** for Apple Music, see below. For the recordings, see above |
 | Playlists there, by file | The copy of their own data that both give to whoever asks for it, read on your computer | Yes |
 | Which songs go together, for ∞ | The open data of ListenBrainz and MusicBrainz, which is in the public domain, one question a second | Yes |
+| KAM on a Roku | An app that shows a film out of your own computer, over your own network, put on your own Roku in its developer mode. It takes nothing from YouTube or SoundCloud itself | Roku has that mode for trying out apps that one makes. What is put on it has to keep to Roku's rules as well, and it can shut out whoever does not. KAM is not in its store, for the reason below |
 | How many people are in a band | MusicBrainz' public API, one question a second | Yes |
 | Videos and pictures in KAM Links | yt-dlp, and then sent to the channel as files | **No**, on most of the sites |
 
@@ -50,6 +51,10 @@ beats, sections and levels, from which no sound can be made again.
 
 In a session every listener's own KAM does this for itself. No sound passes from one to
 another, or through the server.
+
+On a television your computer plays the song: it fetches it as it always does, draws the
+visualisation for it, and sends both to your own Roku as a film, two seconds at a time. Neither of
+them keeps it. What Spotify or Apple Music plays is never sent there.
 
 While another app plays, its sound is its own, from beginning to end. KAM does not record it,
 listen to it or change it. To draw such a song, KAM fetches its own copy of it from YouTube or

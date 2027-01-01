@@ -34,7 +34,42 @@ a robot. Close KAM if you like: it goes on with that when you open it again.
 Where KAM is not sure which recording is the right one, the song says *Which one?* *Choose*, above the
 list, goes through all of those with you.
 
+## On your television
+
+KAM plays on a Roku, or on a television with Roku in it, that is on the same Wi-Fi as your computer.
+
+1. Press the button with the television, at the top of KAM, and then *Set it up*.
+2. Press on the Roku's own remote: Home three times, Up twice, Right, Left, Right, Left, Right. The
+   Roku shows a page for developers. That is free, and how a Roku takes an app from your own computer.
+3. Choose *Enable installer and restart* there, read what Roku wants you to agree to, and choose a
+   password. The Roku starts again.
+4. Type that password in KAM. It puts KAM on the Roku and opens it.
+
+Once only. Then KAM is on the Roku with its own picture, and the button in KAM opens it as well. Your
+computer makes what you see, so leave it on, with KAM open. Its window may be small.
+
+| On the remote | |
+| --- | --- |
+| Up, or Back | The menu: search, your lists, what comes next, the visualisations |
+| Left, right | The song before, and the next one. Held, 10 seconds at a time |
+| Down, or Play | Pause, and on |
+| OK | Another visualisation. It is there after about five seconds, so that the music need not stop |
+| ✱ | Love it, thumbs, shuffle, repeat, ∞ |
+
+To hear it on the computer again, press the button with the television and *Play here again*.
+
 ## When something is wrong
+
+**The television does not find KAM.** Is KAM open, and is the computer awake? Are both on the same
+Wi-Fi, and not one of them on the one for guests? The first time, Windows asks whether KAM may be
+reached on your network. If that was not allowed, open *Allow an app through Windows Firewall* in
+Windows, and tick both boxes of KAM Media Player.
+
+**The button finds no Roku.** Some Wi-Fi does not let devices find each other. Type its address
+instead: it is on the Roku, under Settings, Network, About.
+
+**KAM is gone from the Roku.** It holds one app that was put on it like this, and another one has
+taken its place. Put KAM on it again.
 
 **A song takes several seconds to start.** YouTube says where some songs are and opens
 them only after as long as an advertisement would have taken. KAM waits for that, and looks
