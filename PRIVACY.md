@@ -91,6 +91,10 @@ player in a frame of its own, as on any page that has one. KAM does not look int
 
 Each has its own privacy notice, and each sees your internet address, as every website does.
 
+ListenBrainz and MusicBrainz ask every app to say which one it is and where its makers can be
+reached. So those two learn that it is KAM, which version, and the address of its page on GitHub.
+That is the same for everybody who has that version.
+
 ## Listening together
 
 A session goes through a small server that whoever gave you KAM is running. While you are in

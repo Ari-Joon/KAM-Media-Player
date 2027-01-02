@@ -90,7 +90,7 @@ could be skin: it goes from pink to green by way of plum and blue, and not throu
 
 ![Nine acts, dressed as themselves](img/stickmen-acts.webp)
 
-**360 dances**, from the Charleston to the shuffle, written as they are taught, in counts of eight,
+**372 dances**, from the Charleston to the shuffle, written as they are taught, in counts of eight,
 and drawn exactly on the count. More than a hundred songs have a dance of their own and get it: the
 Y.M.C.A., the Macarena, Thriller, Gangnam Style, Rasputin, Jerusalema. Otherwise the style comes
 from what the artist is known for, then from where the song is from and what kind of music it is,

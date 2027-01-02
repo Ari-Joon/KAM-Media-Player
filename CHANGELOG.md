@@ -1,5 +1,48 @@
 # Changelog
 
+## 2.10.0 - 2027-01-02
+
+Every dance looked at, on its own and in whole songs.
+
+### Added
+
+- **Twelve more ways of singing**, which makes 372 dances. They walk up and down the front of the stage,
+  pick somebody out of the crowd, hold the microphone out to it, have everybody wave, turn round once, or
+  go down on one knee. Which ones a song gets goes by its kind of music. Singers KAM does not know spent
+  17 % of their time on the stage in the same two moves, and now it is 6.
+- **The polka is danced in twos.** It came with 2.9.0 and was never once danced, and it is all that
+  twenty-one countries from Norway to Russia have for two people.
+
+### Fixed
+
+- **When the music stops for a moment, everybody stands still, and goes on from there.** They used to
+  freeze and then make up for everything they had missed at ten to twenty times the speed. That was so in
+  34 of 67 real songs.
+- **Two who dance together keep out of each other.** In the seven close dances their legs were in each
+  other for 97 to 100 % of the time, and now for 5 % at most. Whoever turns goes under the arm, which went
+  through their face, and a dip is a lunge.
+- **Nobody moves faster than a body can.** Of a million moments in those 67 songs 2,727 had a hand that was
+  too fast, and now 41. Elbows that jumped to the other side: 1,897, and now 12. An arm in a head: 855, and
+  now none.
+- **A hand that slaps something gets there.** In three dances it missed the boot by 37 to 47 cm.
+- Whoever turns on one foot stays on it. They went round it in a circle.
+- Nobody sinks to the floor on their way across the stage, and nobody is taken away while they are
+  standing on their head.
+- **The last pose of a song is struck where they stand.** In one song in four they had just walked to
+  their place for a part that never came, and shot back across the stage for the end.
+- Out of a crouch into the hit of a drop they jump, and do not slide there first. A foot that goes past the
+  other one makes up its mind once on which side.
+- **An arm or a leg goes into the shadow by and by.** It went from white to dark grey and back from one
+  picture to the next, 1.7 times a second for everybody on the stage, which flickered.
+
+### Changed
+
+- **Nodding and swaying have a body to them**, slow turns are stepped, and a cane can be seen on a dark stage.
+- Well-known artists keep what they had. In 268 songs that were compared, nearly seventeen hours of music,
+  the place is always the same and the dance in 99.7 % of the seconds.
+- KAM says what it is when it asks ListenBrainz and MusicBrainz: its name, its version and the address of
+  its public page. Nothing of yours goes with it. [Privacy](PRIVACY.md)
+
 ## 2.9.0 - 2027-01-02
 
 Songs are danced as they are where they come from.

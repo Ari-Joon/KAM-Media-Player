@@ -38,7 +38,7 @@ it comes back, everybody down before the drop, and a pose to finish on.
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="docs/img/stickmen-dances.webp" alt="Nine of the dances"><br><b>360 dances</b>. More than a hundred songs have one of their own, and get it</td>
+<td width="50%" align="center"><img src="docs/img/stickmen-dances.webp" alt="Nine of the dances"><br><b>372 dances</b>. More than a hundred songs have one of their own, and get it</td>
 <td width="50%" align="center"><img src="docs/img/stickmen-stages.webp" alt="Twenty-five of the places they dance in"><br><b>89 places</b> to dance in: a rooftop, a reef, a castle, the moon</td>
 </tr>
 </table>
