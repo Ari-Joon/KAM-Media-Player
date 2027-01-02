@@ -26,6 +26,10 @@ were heard. Those were still 23 to 34 ms late, and in 2 of 14 songs half a beat 
 December 2026. Now each drum is found by itself, and what moves on a kick moves on that kick.
 Measured from the pictures, every one of the eighteen answers within 40 ms.
 
+**And it is the right beat.** A salsa, a samba or a reggaeton has its drums in threes across the bar, and the
+beat is not where most of them are. So a song is asked what comes back after one beat, two, four and eight.
+Of 1,242 songs made of 69 rhythms from everywhere, 140 were at a wrong speed until 2.10.0, and now it is nine.
+
 **They look like the song.** Each section has a scheme of strong colours on near-black, and one
 goes to the next round the colour wheel rather than through grey. Which colours is decided by
 the song: how driven it is, how bright, and whether it is in a minor key. It is all worked out

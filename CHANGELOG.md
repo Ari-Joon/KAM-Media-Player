@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.10.1 - 2027-01-02
+
+The beat of salsa, reggaeton, samba, funk, soca and afrobeats.
+
+### Fixed
+
+- **KAM hears how fast a song is when its drums come in threes.** It took the threes for the beat, so
+  everybody danced past it, and every other visual pulsed beside it. All five salsa songs that were tried
+  were at four thirds of their speed, and so was one reggaeton song of five. Of 1,242 songs made of 69
+  rhythms from everywhere, 140 were at a wrong speed, and now 9, eight of them slow ballads whose small
+  beats are counted. In the twenty real songs that were right before not one beat has moved. Songs that KAM
+  knows already are listened to again when they are played.
+- **And where in the beat it is.** In funk, samba and afrobeats it could lie a quarter of a beat beside it
+  for a whole song.
+- **A salsa is stepped as fast as it is danced**, on every beat, which is one step in a third of a second.
+- Whoever has to cross the stage before a drop in a fast waltz does that, and does not crouch first.
+- The arms go in for the last turn of a headspin.
+
 ## 2.10.0 - 2027-01-02
 
 Every dance looked at, on its own and in whole songs.
