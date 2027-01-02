@@ -1,6 +1,6 @@
 # Privacy
 
-Effective: 1 January 2027
+Effective: 2 January 2027
 
 KAM has no accounts, no advertising and no telemetry. Nothing about you, or what you listen
 to, is sent to the people who wrote it. What follows is everything it keeps and everybody it
@@ -15,7 +15,7 @@ In `%APPDATA%\KAM Media Player`, and nowhere else:
 | | |
 |---|---|
 | `library.json` | Favourites, playlists, also those you brought over and the links to those that play elsewhere, the last 300 songs played, what ∞ has learned, your settings, the name you chose for sessions, what was on when you closed it, and where its window was |
-| `artists.json` | How many people are in the bands you have played, for 60 days |
+| `artists.json` | Of whoever you have played: how many they are, where they are from and what people call their music, for 60 days |
 | `visuals` | What was worked out about the songs you heard last, for their visualisations: numbers, not sound, and never more than 25MB |
 | `tv.json` | Once KAM is on a television: what that Roku is called and where it is on your network, the address that it finds KAM at, and how large a picture your computer can make. Not its password |
 | `finder` | A newer yt-dlp than the one it came with, when there is one |
@@ -81,8 +81,8 @@ player in a frame of its own, as on any page that has one. KAM does not look int
 |---|---|---|
 | YouTube | Search, what to finish your words with, songs, covers, songs like this one. A song out of a list you brought over is looked for by its name when it is its turn, or when you come to it while you choose the recordings, and not before | What you search for and play, from your internet address, as if you visited |
 | SoundCloud | Search, songs, covers, songs like this one | The same |
-| ListenBrainz | Which songs go together, for ∞, each time fewer than three are still to come | The names of at most twelve songs: the one that is on, some from your queue, and a few that you love. Where it knows too little, also of those that YouTube or SoundCloud suggest. Nothing that says who you are, but your internet address |
-| MusicBrainz | How many people are in a band | The names of artists |
+| ListenBrainz | Who is on a song that you play, if KAM has not asked about them in the last 60 days. And which songs go together, for ∞, each time fewer than three are still to come | The name of that song and who it is by. For ∞ the names of at most twelve songs: the one that is on, some from your queue, and a few that you love. Where it knows too little, also of those that YouTube or SoundCloud suggest. Nothing that says who you are, but your internet address |
+| MusicBrainz | How many people are in a band, where they are from and what people call their music, just as seldom | The names of artists |
 | Spotify, Apple Music, Deezer, Tidal | The name of a song, when you paste a link to one. Not for a playlist or an album | That link |
 | Apple Music | The songs of a list there, while you have it open or it stands beside the visualisation | Which list you look at, from your internet address. Its player keeps its own cookies, in KAM and nowhere else |
 | KAM's own server | Whether there is a new version of KAM, when it is opened and every four hours, and what is new in it | That somebody at your address has KAM, which is not written down |

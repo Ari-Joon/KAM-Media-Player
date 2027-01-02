@@ -38,10 +38,19 @@ it comes back, everybody down before the drop, and a pose to finish on.
 
 <table>
 <tr>
-<td width="50%" align="center"><img src="docs/img/stickmen-dances.webp" alt="Nine of the dances"><br><b>289 dances</b> in 20 styles. More than a hundred songs have one of their own, and get it</td>
-<td width="50%" align="center"><img src="docs/img/stickmen-stages.webp" alt="Twenty-five of the places they dance in"><br><b>50 places</b> to dance in: a rooftop, a reef, a castle, the moon</td>
+<td width="50%" align="center"><img src="docs/img/stickmen-dances.webp" alt="Nine of the dances"><br><b>360 dances</b>. More than a hundred songs have one of their own, and get it</td>
+<td width="50%" align="center"><img src="docs/img/stickmen-stages.webp" alt="Twenty-five of the places they dance in"><br><b>89 places</b> to dance in: a rooftop, a reef, a castle, the moon</td>
 </tr>
 </table>
+
+## And where the song is from
+
+![Six songs, each danced as at home and on its way from one place into the next: a sabar to the baobabs, a bandari to the bridge in Isfahan, a jarabe to a street in Mexico, K-pop from the cherry trees to Seoul, a garba to Jaipur and a frevo to the carnival](docs/img/stickmen-moving.webp)
+
+A song from Dakar is danced as a sabar under the baobabs. One from Tehran gets a bandari by the bridge
+in Isfahan, and one from Athens a sirtaki by the sea. KAM finds out who sings, where they are from and
+what people call their music. 54 lands and 62 kinds of music have dances and places of their own, and
+where it is not sure, it goes by ear.
 
 ## ∞ knows what comes next
 

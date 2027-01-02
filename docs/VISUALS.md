@@ -90,26 +90,58 @@ could be skin: it goes from pink to green by way of plum and blue, and not throu
 
 ![Nine acts, dressed as themselves](img/stickmen-acts.webp)
 
-**289 dances** in **20 styles**, from the Charleston to the shuffle, written as they are taught,
-in counts of eight, and drawn exactly on the count. More than a hundred songs have a dance of their
-own and get it: the Y.M.C.A., the Macarena, Thriller, Gangnam Style, Rasputin, Jerusalema.
-Otherwise the style comes from what the artist is known for, and failing that from what the music
-itself is like. Some are done upside down: a headspin, a handstand, the worm, a back flip.
+**360 dances**, from the Charleston to the shuffle, written as they are taught, in counts of eight,
+and drawn exactly on the count. More than a hundred songs have a dance of their own and get it: the
+Y.M.C.A., the Macarena, Thriller, Gangnam Style, Rasputin, Jerusalema. Otherwise the style comes
+from what the artist is known for, then from where the song is from and what kind of music it is,
+and failing all of that from what it is like to hear. Some are done upside down: a headspin, a
+handstand, the worm, a back flip.
 
-**Eight are danced by two**, and four by everybody in a line. A waltz, a tango and a jive are one
+**Twelve are danced by two**, and as many by everybody in a line. A waltz, a tango and a jive are one
 dance each and not two people who happen to be near each other: the dance says who has hold of what,
-and both arms are worked out to meet there. In a conga everybody has hold of whoever is in front.
+and both arms are worked out to meet there. In a conga everybody has hold of whoever is in front, and
+in a dabke, a halay or a hora they go hand in hand.
 
 ![A tango, a hopak, a conga, a kick line, a hornpipe, cheerleaders, a swan, canes and the Y.M.C.A.](img/stickmen-dances.webp)
 
-**Fifty places**, each a stage in the same 3D space as the dancers, with lighting that
+**Danced as it is at home.** A song from Dakar is not danced like one from Dublin. So KAM finds out
+where a song is from: by who sings it, by what MusicBrainz knows of them and what people call their
+music, and by the words and the letters of its title. 54 lands have dances and places of their own: a
+bandari by the bridge in Isfahan, a sabar under the baobabs, a garba with sticks in Jaipur, a halay
+among the balloons, a jig in the pub, gumboots in Soweto. And 62 kinds of music do, because heavy
+metal from Finland is not danced like a polka from there.
+
+Of 192 songs by singers from everywhere whom KAM has in a list it gets 188 right. Of 24 by singers
+who are on none it was 17, and where it is not sure it says nothing and goes by ear. A land here is where
+people dance alike. It has nothing to do with borders. Nor does it say what anybody looks like: where
+somebody is from changes what is danced and where, and not what they wear or what colour they are.
+Clothes go by the kind of music. What is holy to somebody is neither danced nor danced in.
+
+![Twelve songs, each danced as at home: sabar, bandari, garba and a jig, bon odori, jarabe, gumboot and sirtaki, frevo, halay, a second line and hula](img/stickmen-world.webp)
+
+**89 places**, each a stage in the same 3D space as the dancers, with lighting that
 knows the song and a camera that cuts on the bar. Some of them know the song: a train
 comes in on the drop, the arcade counts the steps, and the boxing ring goes into the next
 round. The clock over London goes from eleven to twelve as the song does, the toy in the box is
 wound up all through the build, and the roof of the train goes into a tunnel two bars before the
 chorus and comes out of it on the first beat.
 
-![Twenty-five of the fifty](img/stickmen-stages.webp)
+![Twenty-five of them](img/stickmen-stages.webp)
+
+**Twenty ways from one place into the next.** A song goes to between three and seven places. It gets
+from one to the other on the bar line: through a snowflake or a heart, in a cloud of coloured powder,
+on a record that turns, by tiles as in Isfahan, or with a few strokes of a brush. Which one it is goes
+by where the song is from, what it is called and what kind of music it is. A part that goes on for
+long moves on in the middle of it.
+
+![Eight of the ways: a snowflake, tiles, powder, a brush, a heart, a record, a wave and a fan](img/stickmen-ways.webp)
+
+**They play with one another.** One calls and the others answer. Two sides dance against each other.
+A move goes along the line from one to the next, or everybody joins in one after the other. Or there
+is a lane, with the others clapping on both sides and somebody coming down the middle. Three songs in
+four have something of this in them, for a few bars, and the camera has shots of its own for it.
+
+![A lane, a battle, call and answer, and everybody joining in](img/stickmen-games.webp)
 
 **And what only a camera can do**, once in a song and not in every song: everybody in a window of
 their own, landing one after the other on the beat, with their names on them if there are guests;

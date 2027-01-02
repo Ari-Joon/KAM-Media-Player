@@ -15,10 +15,10 @@ This describes the software accurately. It is not legal advice.
 | What is in a list at Apple Music | Shown by the small player that Apple hands out for other people's pages, as it is, in a frame of its own. Spotify's is not used: its terms leave out apps that also play from elsewhere | Yes. Apple says nothing of apps |
 | Playlists there, as a list of KAM's own | You play your list in its own app, Windows says what each song is called, and KAM looks for a recording on YouTube or SoundCloud. Beside Apple Music KAM presses next by itself for as long as you have it go through the list. Beside Spotify every next is a press of yours, and nothing is written down while you are not on that page | **Not clear** for Apple Music, see below. For the recordings, see above |
 | Playlists there, by file | The copy of their own data that both give to whoever asks for it, read on your computer | Yes |
-| Which songs go together, for ∞ | The open data of ListenBrainz and MusicBrainz, which is in the public domain, one question a second | Yes |
+| Which songs go together, for ∞ | The open data of ListenBrainz, which is in the public domain, one question a second | Yes |
 | KAM on a Roku, in Media Assistant | That app, out of Roku's store, plays the address that it is told. KAM tells it one of your own computer, over your own network | That is what it is there for. For the music in it, see above |
 | KAM's own app on a Roku | It shows the same film, and is put on your own Roku in its developer mode. It takes nothing from YouTube or SoundCloud itself | Roku's agreement lets people try out their own apps on their own Roku, not for money and not for others. They may not infringe anybody's rights, Roku can end it at any time, and whoever made the app answers for it. KAM is not in Roku's store, for the reason below |
-| How many people are in a band | MusicBrainz' public API, one question a second | Yes |
+| Who is on a song, how many they are, where they are from and what people call their music | The public doors of MusicBrainz and ListenBrainz, one question a second | Yes, for as long as nobody is paid. See below |
 | Videos and pictures in KAM Links | yt-dlp, and then sent to the channel as files | **No**, on most of the sites |
 
 So this is software for private use, by its maker and their friends. It is not offered for
@@ -42,6 +42,14 @@ copies or analyses its content. They say nothing of Windows' media keys, or of w
 own list are called, and only their names and lengths are written down: no sound, no cover, nothing of
 anybody else's. Whether pressing next by itself falls under it nobody has decided. Who does not want to find
 out presses next in Apple Music by hand: KAM writes the songs down just the same.
+
+### What people call their music
+
+Names, and who was in which band, are in the public domain at MusicBrainz. The words that people put to
+an artist, "mbalax" or "synth-pop", are [theirs under CC BY-NC-SA 3.0](https://musicbrainz.org/doc/About/Data_License):
+with their name on it, and not for money. KAM is not for money. **A version that is sold would have to
+become a [supporter of the MetaBrainz Foundation](https://metabrainz.org/supporters/account-type), or do
+without them.** The same goes for asking their server at all.
 
 ## What KAM Media Player does
 

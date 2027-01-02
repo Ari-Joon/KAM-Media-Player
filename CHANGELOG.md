@@ -1,5 +1,57 @@
 # Changelog
 
+## 2.9.0 - 2027-01-02
+
+Songs are danced as they are where they come from.
+
+### Added
+
+- **A song is danced as it is at home.** KAM finds out who is on it, where they are from and what people
+  call their music. 54 lands have dances and places of their own, from Dakar to Seoul and from Oslo to
+  Buenos Aires, and so have 62 kinds of music. The title counts as well. Where KAM is not sure it goes by
+  ear, as before. Nobody's looks are guessed from where they are from.
+- **71 more dances, which makes 360**: bandari, dabke and halay, sabar, pantsula and gumboot, garba and
+  kathak, bon odori and a dance with long silk, jarabe, frevo and a second line with umbrellas, kolo, csardas and
+  cancan, and many more. Four of them are for two. Some have sticks, fans, ribbons or a cloth in their hands.
+- **39 more places, which makes 89**: the bridge in Isfahan and a souk, the Sahara by night with a caravan,
+  baobabs, Lagos and Soweto, Jaipur, the rice terraces, Tokyo and Seoul, Rio, Havana and the Andes, Paris,
+  Venice, a harbour in the Aegean, a fjord, a pub, a stream with cherry trees and lanterns, and a ship
+  with dolphins beside it.
+- **Twenty ways from one place into the next**: through a snowflake, a heart or a star, in coloured powder,
+  on a record that turns, by tiles, with a brush. Before, close to half of the changes were a plain cut.
+- **They play with one another**: call and answer, one side against the other, a move that goes along the
+  line, joining in one after the other, and a lane with somebody coming down the middle. Three songs in
+  four have some of it, and there are five new shots of the camera for it.
+- **Clothes and instruments go by the kind of music** for everybody who has none of their own.
+
+### Changed
+
+- **A long song moves on.** Of 67 songs that were measured half stayed in one place for a minute and a half
+  at a stretch, and one for nearly five. And a second verse is never where the chorus is.
+- **Who is singing may turn out while the song is on.** Nobody is changed in the middle of a line any more:
+  it waits for the next part of the song.
+- **One dance goes over into the next more smoothly.** The fastest hand between two dances was faster
+  than in any dance, and is now as fast as in them.
+- **The garden in blossom is Japan's now**, with a castle, a moat and a red bridge. It had the gate of a
+  shrine in it, and songs from anywhere could end up there, those of K-pop groups as well. They have the
+  stream with the cherry trees instead.
+- Well-known artists keep what they had, but for stars of Latin music and reggae, who now dance as they do
+  at home.
+- KAM asks ListenBrainz and MusicBrainz about whoever is on a song that is new to it, with the name of the
+  song and who it is by. It did that for bands and for ∞ already. [Privacy](PRIVACY.md) says it in full.
+
+### Fixed
+
+- Hips that jumped within a dance. Of 3,319 counts that were measured 14 did, and now none does.
+- A band of which nobody knows how many they are was one person. Now it is four.
+- **The television could stay dark for 20 seconds**: with a long fade, when somebody pressed another song in
+  the last seconds of one and then skipped it. The film waited for the song that was going out, which KAM
+  had let go of by then.
+- **When the player of a Roku gives up in the middle of a song**, it goes on from there. KAM gave it the
+  same film again from where that had begun, which was thrown away long before.
+- An arrow on the remote, in the same second as somebody goes to another place at the computer, is not
+  lost any more.
+
 ## 2.8.1 - 2027-01-01
 
 KAM on a Roku, without developer mode.
