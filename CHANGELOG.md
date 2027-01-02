@@ -1,5 +1,38 @@
 # Changelog
 
+## 2.11.0 - 2027-01-02
+
+Another song on a Roku without waiting, and a KAM that rests.
+
+### Changed
+
+- **Another song on a Roku is there without loading.** Each time that somebody pressed a song, or went to
+  another place in one, the Roku loaded for six to seven seconds, with nothing to see and nothing to hear.
+  Now the song that is on plays on for about four seconds and goes over into the new one.
+- **KAM's window takes far less of the computer.** Three little bars beside the song that plays had the
+  whole window drawn anew as often as the screen is, which is 240 times a second on a fast one. On a laptop
+  with two graphics chips the one that the screen hangs on was 18 % busy while a song played, and is 3 % now,
+  and the processor has half as much to do. Paused, KAM needs next to nothing. It looks as it did.
+- **The film for a television is made about four times as fast**, because the window does not get in its
+  way any more: two seconds of it took 1.2 to 1.8 seconds on that laptop, and now 0.3. With KAM minimised
+  the computer has the least to do.
+- **Up to twenty seconds of that film are made ahead.** The driver of a graphics chip stands still for
+  some seconds now and then. Once that stopped a song on the television, and now nobody notices.
+
+### Fixed
+
+- The picture on the television stays as large as the computer can make it. A single pause among the
+  first pictures made it smaller for a whole day.
+- **Listening together, a Roku keeps to the others**, within two seconds. It could be up to 49 seconds
+  from them, and stayed like that.
+- A song that was skipped stopped with a click on the television. It goes out softly, as on the computer.
+- Pressed in the last seconds of a song, the next one could begin twice on the television.
+- After somebody had gone far ahead with the remote, the next song was put where the one before still was.
+- A film that was made anew, in another size, was taken for a Roku that had run dry. It got more in reserve
+  then, and for ten minutes every other song came twice as late.
+- Next, pressed in KAM in the last seconds of an Apple Music song: the visual of the one after it was up to a
+  second ahead of the music.
+
 ## 2.10.1 - 2027-01-02
 
 The beat of salsa, reggaeton, samba, funk, soca and afrobeats.

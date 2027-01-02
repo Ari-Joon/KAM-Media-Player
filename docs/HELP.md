@@ -47,8 +47,10 @@ KAM plays on a Roku, or on a television with Roku in it, that is on the same Wi-
 4. Press *Play*.
 
 Once only. After that it is the button with the television and *Play*. Your computer makes what you see,
-so leave it on, with KAM open. Its window may be small. You choose the songs there, and Play on the
-remote pauses. To hear it on the computer again, press the button and *Play here again*.
+so leave it on, with KAM open. You may minimise its window, and then the computer has the least to do.
+You choose the songs there. Another one is on after about four seconds, and until then the one before
+plays on. Play on the remote pauses. To hear it on the computer again, press the button and *Play here
+again*.
 
 ### KAM's own app on the Roku
 
