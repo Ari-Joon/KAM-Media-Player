@@ -15,6 +15,7 @@ In `%APPDATA%\KAM Media Player`, and nowhere else:
 | | |
 |---|---|
 | `library.json` | Favourites, playlists, also those you brought over and the links to those that play elsewhere, the last 300 songs played, what ∞ has learned, your settings, the name you chose for sessions, what was on when you closed it, and where its window was |
+| `pictures` | The pictures that you gave your playlists, as the square that you see there and not as the photo that it came from. One that is on no playlist any more is deleted when KAM is opened |
 | `artists.json` | Of whoever you have played: how many they are, where they are from and what people call their music, for 60 days |
 | `visuals` | What was worked out about the songs you heard last, for their visualisations: numbers, not sound, and never more than 25MB |
 | `tv.json` | Once KAM is on a television: what that Roku is called and where it is on your network, the address that it finds KAM at, and how large a picture your computer can make. Not its password |

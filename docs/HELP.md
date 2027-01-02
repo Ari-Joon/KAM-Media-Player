@@ -34,6 +34,20 @@ a robot. Close KAM if you like: it goes on with that when you open it again.
 Where KAM is not sure which recording is the right one, the song says *Which one?* *Choose*, above the
 list, goes through all of those with you.
 
+## A picture for a playlist
+
+Open the playlist and press its picture. Take a photo from your computer, drag it to where you want it
+and make it larger with the wheel of the mouse, or choose an emoji, up to three letters, the cover of
+one of its songs, or one of KAM's. You can also drop a photo on the page of the playlist, or copy one and
+paste it there. A JPG or a PNG works, and the HEIC of an iPhone does not.
+
+The favourites and a list that plays in Apple Music or Spotify can have one as well: *Change the
+picture* in their menu, which the right mouse button opens. *Take the picture away* brings back the
+covers of its songs.
+
+Only the square that you see is kept, on your computer. Nobody else gets it, and your photo stays as it
+was.
+
 ## On your television
 
 KAM plays on a Roku, or on a television with Roku in it, that is on the same Wi-Fi as your computer.
@@ -49,8 +63,8 @@ KAM plays on a Roku, or on a television with Roku in it, that is on the same Wi-
 Once only. After that it is the button with the television and *Play*. Your computer makes what you see,
 so leave it on, with KAM open. You may minimise its window, and then the computer has the least to do.
 You choose the songs there. Another one is on after about four seconds, and until then the one before
-plays on. Play on the remote pauses. To hear it on the computer again, press the button and *Play here
-again*.
+plays on. Play on the remote pauses. How loud it is, only the remote of the Roku or of the television
+can say. To hear it on the computer again, press the button and *Play here again*.
 
 ### KAM's own app on the Roku
 

@@ -73,7 +73,7 @@ learns about you stays on your computer.
 </tr>
 <tr>
 <td width="50%" align="center"><img src="docs/img/bring.webp" alt="Two ways to bring a playlist"><br><b>Paste the link of a playlist</b>, and that is all. What is in one from Apple Music is listed in KAM. No passwords: you stay signed in where you are</td>
-<td width="50%" align="center"><img src="docs/img/playlist.webp" alt="A playlist that came from Spotify"><br><b>Or make it KAM's own</b>, to shuffle it and to mix it with everything else</td>
+<td width="50%" align="center"><img src="docs/img/playlist.webp" alt="A playlist that came from Spotify"><br><b>Or make it KAM's own</b>, to shuffle it, to mix it with everything else, and to give it a picture of your own</td>
 </tr>
 <tr>
 <td width="50%" align="center"><img src="docs/img/pick.webp" alt="A playlist at Apple Music, and how much of it is in KAM"><br><b>Play it once in its own app, and KAM does the rest.</b> It knows the songs that it has already, finds the others, and asks you only where it is not sure</td>
@@ -102,10 +102,10 @@ songs, OK for the next visualisation.
 
 ![Pocket size](docs/img/pocket.webp)
 
-A wheel that clicks. Turn it for the volume, press the middle for the next visualisation, hold
-it for your music. After three seconds nothing is left on its screen but the picture. Pull at an
-edge and all of it grows, pull at the screen and only that does. It stays on top of everything
-else.
+A wheel that clicks. Turn it for the volume, or press its two lower keys, press the middle for the
+next visualisation, hold it for your music. After three seconds nothing is left on its screen but the
+picture. Pull at an edge and all of it grows, pull at the screen and only that does. It stays on top of
+everything else.
 
 ## What it does not do
 

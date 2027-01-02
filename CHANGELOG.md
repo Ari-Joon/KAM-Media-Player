@@ -1,5 +1,31 @@
 # Changelog
 
+## 2.12.0 - 2027-01-02
+
+Louder and quieter on the iPod, and a picture of your own for a playlist.
+
+### Added
+
+- **Two more keys on the wheel of the iPod**: quieter on the lower left, louder on the lower right. Held
+  down, they go on. They work in a list as well, and its screen shows how loud it is. Turning the wheel
+  does the same as before. A Roku lets nobody but its own remote turn its volume, and while KAM plays
+  there the keys say so.
+- **A picture of your own for a playlist**, for your favourites, and for a list that plays in Apple Music
+  or Spotify. Press the picture on the page of a list. A photo from your computer, moved and made larger
+  until it sits right, an emoji or some letters on a colour, the cover of one of its songs, or one that
+  KAM has painted. You can also drop a photo on that page, or paste one. It is there on the iPod too.
+- **Everything that can be done with a playlist is under the right mouse button**, in the list at the side
+  and on the first page.
+
+### Changed
+
+- The list of your playlists on the iPod shows what is on the front of each.
+
+### Fixed
+
+- "Quieter" switched the sound on again when KAM was muted.
+- With the arrow keys and the mouse wheel, the last step down was not silence.
+
 ## 2.11.0 - 2027-01-02
 
 Another song on a Roku without waiting, and a KAM that rests.
